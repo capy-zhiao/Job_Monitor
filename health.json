@@ -60,7 +60,7 @@
   "last_ok": "2026-11-28"
  },
  "Arctic Wolf": {
-  "fail_runs": 5,
+  "fail_runs": 6,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-26",
   "reported_fail": true
@@ -81,7 +81,7 @@
   "last_ok": "2026-11-28"
  },
  "BMO": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-28"
  },
@@ -91,13 +91,13 @@
   "last_ok": "2026-11-28"
  },
  "BlackBerry": {
-  "fail_runs": 16,
+  "fail_runs": 17,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-22",
   "reported_fail": true
  },
  "BlackBerry (Security)": {
-  "fail_runs": 4,
+  "fail_runs": 5,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-27",
   "reported_fail": true
@@ -107,7 +107,7 @@
   "last_ok": "2026-11-28"
  },
  "CIBC": {
-  "fail_runs": 39,
+  "fail_runs": 40,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-16",
   "reported_fail": true
@@ -142,10 +142,9 @@
   "last_ok": "2026-11-28"
  },
  "Ciena": {
-  "fail_runs": 6,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-11-26",
-  "reported_fail": true
+  "last_ok": "2026-11-28"
  },
  "Cisco": {
   "fail_runs": 0,
@@ -351,7 +350,7 @@
   "reported_empty": true
  },
  "Interac": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-28"
  },
@@ -389,7 +388,7 @@
   "last_ok": "2026-11-28"
  },
  "Magical": {
-  "fail_runs": 13,
+  "fail_runs": 14,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-24",
   "reported_fail": true
@@ -416,12 +415,12 @@
   "last_ok": "2026-11-28"
  },
  "Microsoft": {
-  "fail_runs": 1,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-28"
  },
  "Microsoft (Security)": {
-  "fail_runs": 1,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-28"
  },
@@ -573,7 +572,7 @@
   "last_ok": "2026-11-28"
  },
  "SAP": {
-  "fail_runs": 166,
+  "fail_runs": 167,
   "last_error": "HTTP Error 404: Not Found",
   "reported_fail": true
  },
@@ -647,13 +646,13 @@
   "last_ok": "2026-11-28"
  },
  "TD": {
-  "fail_runs": 18,
+  "fail_runs": 19,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-22",
   "reported_fail": true
  },
  "TD (Security)": {
-  "fail_runs": 39,
+  "fail_runs": 40,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-16",
   "reported_fail": true
@@ -676,7 +675,7 @@
   "last_ok": "2026-11-28"
  },
  "Trend Micro": {
-  "fail_runs": 13,
+  "fail_runs": 14,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-24",
   "reported_fail": true
