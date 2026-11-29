@@ -1066,5 +1066,17 @@
 "AI/ML": 121,
 "Research": 49
 }
+},
+{
+"date": "2026-11-29",
+"total": 841,
+"ca": 436,
+"by": {
+"SDE": 598,
+"AI/ML": 120,
+"Other": 42,
+"Security": 32,
+"Research": 49
+}
 }
 ]
