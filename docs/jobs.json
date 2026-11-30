@@ -1,12 +1,21 @@
 {
- "generated_at": "2026-11-30 02:33 UTC",
- "count": 840,
+ "generated_at": "2026-11-30 12:22 UTC",
+ "count": 828,
  "stats": {
   "sources": 180,
   "ats": 27,
   "responded": 160
  },
  "jobs": [
+  {
+   "company": "MSCI",
+   "title": "Software Engineer",
+   "location": "NYC",
+   "url": "https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-11-30",
+   "posted": "2026-11-30",
+   "category": "SDE"
+  },
   {
    "company": "Micron Technology",
    "title": "Product Applications Engineer New Grad",
@@ -61,16 +70,6 @@
    "title": "Software Engineering - New Grad",
    "location": "Ottawa, Canada",
    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/Ottawa/Software-Engineering---New-Grad_R032171",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-28",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Software Engineering - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171",
    "first_seen": "2026-11-25",
    "posted": "2026-11-28",
    "category": "SDE"
@@ -486,9 +485,9 @@
   {
    "company": "Google",
    "logo": "logos/google.com.png",
-   "title": "AI Software Engineer, Workspace",
+   "title": "AI Software Developer, Workspace",
    "location": "Waterloo, ON, Canada",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/132402672996098758-ai-software-engineer-workspace",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/132402672996098758-ai-software-developer-workspace",
    "first_seen": "2026-11-25",
    "category": "SDE"
   },
@@ -522,16 +521,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Engineer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-25",
-   "category": "SDE"
-  },
-  {
    "company": "AMD",
    "logo": "logos/amd.com.png",
    "title": "Software Development Engineer (1 year contract)",
@@ -547,16 +536,6 @@
    "location": "MARKHAM, Ontario, Canada",
    "url": "https://careers.amd.com/careers-home/jobs/98337",
    "first_seen": "2026-11-25",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Developer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-   "first_seen": "2026-11-21",
-   "posted": "2026-11-25",
    "category": "SDE"
   },
   {
@@ -924,16 +903,6 @@
    "location": "Seattle, WA",
    "url": "https://www.amazon.jobs/jobs/10612129/apply",
    "first_seen": "2026-11-25",
-   "posted": "2026-11-21",
-   "category": "SDE"
-  },
-  {
-   "company": "BMO",
-   "logo": "logos/bmo.com.png",
-   "title": "AI Software Engineer",
-   "location": "Toronto, ON, CAN",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/AI-Software-Engineer_R260032207",
-   "first_seen": "2026-11-23",
    "posted": "2026-11-21",
    "category": "SDE"
   },
@@ -1979,16 +1948,6 @@
    "category": "Research"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Engineer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-17",
-   "category": "SDE"
-  },
-  {
    "company": "Steel",
    "title": "Software Engineer Intern - Summer 2027",
    "location": "Toronto, Canada",
@@ -2547,16 +2506,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "AI/ML Layout Engineering Intern (Winter 2027)",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "AI/ML"
-  },
-  {
    "company": "Bask Health",
    "title": "Frontend Engineer New Grad",
    "location": "Remote in USA",
@@ -3057,16 +3006,6 @@
    "location": "Montreal, Quebec, Canada",
    "url": "https://apply.workable.com/genetec-inc/j/9EC7AB917E/",
    "first_seen": "2026-10-13",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Engineer",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-software-engineer_R031266",
-   "first_seen": "2026-09-23",
    "posted": "2026-11-10",
    "category": "SDE"
   },
@@ -3882,6 +3821,16 @@
    "category": "SDE"
   },
   {
+   "company": "Google",
+   "logo": "logos/google.com.png",
+   "title": "Software Developer II - Early Career",
+   "location": "Waterloo, Canada +1",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/93868335938052806",
+   "first_seen": "2026-11-03",
+   "posted": "2026-11-03",
+   "category": "SDE"
+  },
+  {
    "company": "DRW",
    "logo": "logos/drw.com.png",
    "title": "AI Enablement Engineer",
@@ -3907,6 +3856,16 @@
    "location": "Seattle, WA",
    "url": "https://go.vansh.nyc/1ec",
    "first_seen": "2026-11-03",
+   "posted": "2026-11-03",
+   "category": "SDE"
+  },
+  {
+   "company": "Google",
+   "logo": "logos/google.com.png",
+   "title": "Software Engineer II - Early Career",
+   "location": "Mountain View, CA +11",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318",
+   "first_seen": "2026-11-02",
    "posted": "2026-11-03",
    "category": "SDE"
   },
@@ -3967,16 +3926,6 @@
    "category": "SDE"
   },
   {
-   "company": "Google",
-   "logo": "logos/google.com.png",
-   "title": "Software Developer 2 – Early Career",
-   "location": "Montreal, QC, Canada; Waterloo, ON, Canada",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/93868335938052806",
-   "first_seen": "2026-11-03",
-   "posted": "2026-11-02",
-   "category": "SDE"
-  },
-  {
    "company": "GIRO",
    "title": "Winter 2027 - Front-End Web Development Intern",
    "location": "Montréal, Canada",
@@ -4010,16 +3959,6 @@
    "title": "Int Database Reliability Engineer (DBRE)",
    "location": "Remote or Mississauga",
    "url": "https://jobs.lever.co/pointclickcare/44f485fb-6d6f-44ed-a034-bb823a5caf1e",
-   "first_seen": "2026-11-02",
-   "posted": "2026-11-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Google",
-   "logo": "logos/google.com.png",
-   "title": "Software Engineer 2 – Early Career",
-   "location": "Palo Alto, CA; Madison, WI; Seattle, WA; LA; Raleigh, NC; San Bruno, CA; Durham, NC; Pittsburgh, PA; Kirkland, WA; NYC; Sunnyvale, CA; Mountain View, CA",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318",
    "first_seen": "2026-11-02",
    "posted": "2026-11-02",
    "category": "SDE"
@@ -4263,16 +4202,6 @@
    "first_seen": "2026-11-01",
    "posted": "2026-11-01",
    "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Development Engineer (Global E-Commerce-Quality Platform & AI Test Automation)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16H",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
   },
   {
    "company": "TikTok",
@@ -4610,16 +4539,6 @@
    "title": "New Grad 2027: Data Scientist (Multimedia) (Master's)",
    "location": "San Jose, CA",
    "url": "https://go.vansh.nyc/16O",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Data Scientist (Multimedia)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16V",
    "first_seen": "2026-11-01",
    "posted": "2026-11-01",
    "category": "AI/ML"
@@ -5434,16 +5353,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Photonic Card Software Developer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
-   "first_seen": "2026-09-23",
-   "posted": "2026-10-31",
-   "category": "SDE"
-  },
-  {
    "company": "Maya HTT",
    "logo": "logos/mayahtt.com.jpg",
    "title": "AI solutions developer",
@@ -5451,15 +5360,6 @@
    "url": "https://jobs.ashbyhq.com/maya-htt/8b8a7250-7015-4b8f-b3e3-509a31a55a9d",
    "first_seen": "2026-10-30",
    "posted": "2026-10-30",
-   "category": "SDE"
-  },
-  {
-   "company": "Google",
-   "logo": "logos/google.com.png",
-   "title": "Software Developer, Apple Build Rules",
-   "location": "Waterloo, ON, Canada",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/75335625070256838-software-developer-apple-build-rules",
-   "first_seen": "2026-10-30",
    "category": "SDE"
   },
   {
@@ -5499,26 +5399,6 @@
    "first_seen": "2026-10-30",
    "posted": "2026-10-30",
    "category": "AI/ML"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Routing/IP Software Engineer  - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
-   "first_seen": "2026-10-28",
-   "posted": "2026-10-30",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "SVT/PV Engineer 1 - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622",
-   "first_seen": "2026-09-23",
-   "posted": "2026-10-30",
-   "category": "SDE"
   },
   {
    "company": "Canadian Bank Note",
