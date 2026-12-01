@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01 02:56 UTC",
- "count": 821,
+ "generated_at": "2026-12-01 20:38 UTC",
+ "count": 680,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 157
+  "responded": 155
  },
  "jobs": [
   {
@@ -17,10 +17,86 @@
    "category": "Security"
   },
   {
+   "company": "Verkada",
+   "title": "New Grad 2027: Embedded Software Engineer",
+   "location": "San Mateo, CA",
+   "url": "https://go.vansh.nyc/1NL",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "Ubisoft",
+   "logo": "logos/ubisoft.com.png",
+   "title": "AI Programmer (Far Cry)",
+   "location": "Montreal, QC, Canada",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000164577879",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "Other"
+  },
+  {
    "company": "SoundExchange",
    "title": "Software Engineer - New Business/New Tech",
    "location": "USA",
    "url": "https://job-boards.greenhouse.io/soundexchangeinc/jobs/5289191007",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "Morgan Stanley",
+   "title": "Frontend Software Engineer",
+   "location": "NYC",
+   "url": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "Coco Robotics",
+   "title": "System Software Engineer",
+   "location": "Palo Alto, CA; SF; LA; United States",
+   "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "Coco Robotics",
+   "title": "System Software Engineer",
+   "location": "Palo Alto, CA; San Francisco, CA; Los Angeles, CA",
+   "url": "https://go.vansh.nyc/1ND",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "Canadian Bank Note",
+   "logo": "logos/cbnco.com.png",
+   "title": "Platform Developer",
+   "location": "Ottawa, ON, Canada",
+   "url": "https://jobs.smartrecruiters.com/canadianbanknotecompany/744000164610761",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "ByteDance",
+   "logo": "logos/bytedance.com.png",
+   "title": "New Grad 2027: Software Engineer, CIS",
+   "location": "San Jose, CA",
+   "url": "https://go.vansh.nyc/1Nq",
+   "first_seen": "2026-12-01",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "ByteDance",
+   "logo": "logos/bytedance.com.png",
+   "title": "New Grad 2027: Software Engineer (Infrastructure Distributed Storage)",
+   "location": "San Jose, CA",
+   "url": "https://go.vansh.nyc/1NR",
    "first_seen": "2026-12-01",
    "posted": "2026-12-01",
    "category": "SDE"
@@ -36,16 +112,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ubisoft",
-   "logo": "logos/ubisoft.com.png",
-   "title": "Security Site Reliability Specialist",
-   "location": "Montreal, QC, Canada",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000164354197",
-   "first_seen": "2026-12-01",
-   "posted": "2026-11-30",
-   "category": "Security"
-  },
-  {
    "company": "Nokia",
    "logo": "logos/nokia.com.png",
    "title": "Jr. Embedded Software Developer - Timing and Synchronization",
@@ -56,28 +122,31 @@
    "category": "SDE"
   },
   {
-   "company": "Hastings Direct",
-   "title": "New Grad 2027: Data Science",
-   "location": "Uk, Canada",
-   "url": "https://go.vansh.nyc/1MX",
-   "first_seen": "2026-12-01",
-   "posted": "2026-11-30",
-   "category": "Other"
-  },
-  {
-   "company": "Hastings Direct",
-   "title": "New Grad 2027: Data Engineering",
-   "location": "Uk, Canada",
-   "url": "https://go.vansh.nyc/1MW",
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Optical Package Test Engineer New Grad",
+   "location": "Santa Clara, CA; United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525",
    "first_seen": "2026-12-01",
    "posted": "2026-11-30",
    "category": "SDE"
   },
   {
-   "company": "Hastings Direct",
-   "title": "New Grad 2027: Data Engineer",
-   "location": "Uk, Canada",
-   "url": "https://go.vansh.nyc/1MY",
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+   "location": "Remote in USA; United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+   "first_seen": "2026-12-01",
+   "posted": "2026-11-30",
+   "category": "AI/ML"
+  },
+  {
+   "company": "Marvell",
+   "logo": "logos/marvell.com.png",
+   "title": "Software/Firmware Engineer – Early Career",
+   "location": "Santa Clara, CA",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2",
    "first_seen": "2026-12-01",
    "posted": "2026-11-30",
    "category": "SDE"
@@ -121,15 +190,6 @@
    "first_seen": "2026-12-01",
    "posted": "2026-11-30",
    "category": "Security"
-  },
-  {
-   "company": "MSCI",
-   "title": "Software Engineer",
-   "location": "NYC",
-   "url": "https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false",
-   "first_seen": "2026-11-30",
-   "posted": "2026-11-30",
-   "category": "SDE"
   },
   {
    "company": "Micron Technology",
@@ -205,16 +265,6 @@
    "first_seen": "2026-11-28",
    "posted": "2026-11-27",
    "category": "SDE"
-  },
-  {
-   "company": "Ubisoft",
-   "logo": "logos/ubisoft.com.png",
-   "title": "Cloud Security Specialist",
-   "location": "Montreal, QC, Canada",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000164031149",
-   "first_seen": "2026-11-27",
-   "posted": "2026-11-27",
-   "category": "Security"
   },
   {
    "company": "LawDepot",
@@ -1745,6 +1795,7 @@
   },
   {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "Junior Field Service Engineer - AV",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/3oLKf4xhmq/Junior-Field-Service-Engineer-AV",
@@ -1753,6 +1804,7 @@
   },
   {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "AV Service Engineer, Control Systems & Device Integration",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/8iyu3m8Iem/AV-Service-Engineer-Control-Systems-Device-Integration",
@@ -2101,24 +2153,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Shopify",
-   "logo": "logos/shopify.com.png",
-   "title": "CAN Software Engineering Internships Summer 2027",
-   "location": "Remote - Americas",
-   "url": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
-   "first_seen": "2026-11-16",
-   "category": "SDE"
-  },
-  {
-   "company": "Shopify",
-   "logo": "logos/shopify.com.png",
-   "title": "Applied Machine Learning Engineering Internships Summer 2027",
-   "location": "Remote - Americas",
-   "url": "https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536",
-   "first_seen": "2026-11-16",
-   "category": "AI/ML"
-  },
-  {
    "company": "Steel",
    "title": "Software Engineer Intern - Summer 2027",
    "location": "Toronto, Canada",
@@ -2178,15 +2212,6 @@
    "location": "San Jose, CA +1",
    "url": "https://bitdeer.breezy.hr/p/ed6314823d0c-sre-monitoring-platform-software-engineer",
    "first_seen": "2026-11-18",
-   "posted": "2026-11-13",
-   "category": "SDE"
-  },
-  {
-   "company": "TextNow",
-   "title": "Software Developer - Backend",
-   "location": "SF",
-   "url": "https://job-boards.greenhouse.io/textnowinc/jobs/4504529009",
-   "first_seen": "2026-11-14",
    "posted": "2026-11-13",
    "category": "SDE"
   },
@@ -2282,16 +2307,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ericsson",
-   "logo": "logos/ericsson.com.png",
-   "title": "Junior L1 Software Developer",
-   "location": "Ottawa,Ontario,Canada",
-   "url": "https://jobs.ericsson.com/careers/job/563121777519326",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-12",
-   "category": "SDE"
-  },
-  {
    "company": "DMC Engineering",
    "title": "Entry Level Software Engineer",
    "location": "Seattle, WA; Chicago, IL",
@@ -2365,26 +2380,6 @@
    "title": "Systems/Software Engineer I",
    "location": "Sunnyvale, CA",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2",
-   "first_seen": "2026-11-13",
-   "posted": "2026-11-12",
-   "category": "SDE"
-  },
-  {
-   "company": "Hewlett Packard Enterprise",
-   "logo": "logos/hpe.com.png",
-   "title": "Systems/Software Engineer 1",
-   "location": "Sunnyvale, CA",
-   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2",
-   "first_seen": "2026-11-13",
-   "posted": "2026-11-12",
-   "category": "SDE"
-  },
-  {
-   "company": "Hewlett Packard Enterprise",
-   "logo": "logos/hpe.com.png",
-   "title": "Systems/Software Engineer 1",
-   "location": "Sunnyvale, CA",
-   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821",
    "first_seen": "2026-11-13",
    "posted": "2026-11-12",
    "category": "SDE"
@@ -2494,16 +2489,6 @@
    "first_seen": "2026-11-12",
    "posted": "2026-11-12",
    "category": "Research"
-  },
-  {
-   "company": "GlobalFoundries",
-   "logo": "logos/gf.com.png",
-   "title": "New Grad 2027: Tapeout Biz Products & Engineering",
-   "location": "Austin, TX",
-   "url": "https://go.vansh.nyc/1w3",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "SDE"
   },
   {
    "company": "Bask Health",
@@ -3028,16 +3013,6 @@
    "category": "SDE"
   },
   {
-   "company": "Canadian Bank Note",
-   "logo": "logos/cbnco.com.png",
-   "title": "Platform Developer",
-   "location": "Ottawa, ON, Canada",
-   "url": "https://jobs.smartrecruiters.com/canadianbanknotecompany/744000160956665",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
    "company": "CSC Generation",
    "title": "Junior Software Engineer",
    "location": "Remote - Toronto, Canada",
@@ -3064,16 +3039,6 @@
    "first_seen": "2026-10-13",
    "posted": "2026-11-10",
    "category": "AI/ML"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Spécialiste en tests logiciels / Software Test Specialist - Unified Platform",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/9EC7AB917E/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-11-10",
-   "category": "SDE"
   },
   {
    "company": "Planview",
@@ -3148,15 +3113,6 @@
    "location": "San Francisco, CA",
    "url": "https://www.amazon.jobs/jobs/10599912/apply",
    "first_seen": "2026-11-12",
-   "posted": "2026-11-07",
-   "category": "SDE"
-  },
-  {
-   "company": "Shield AI",
-   "title": "Software Engineer 1 New Grad - Internal Tools",
-   "location": "Seattle, WA",
-   "url": "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true",
-   "first_seen": "2026-11-11",
    "posted": "2026-11-07",
    "category": "SDE"
   },
@@ -3254,15 +3210,6 @@
    "category": "SDE"
   },
   {
-   "company": "nesto",
-   "logo": "logos/nesto.ca.png",
-   "title": "QA Analyst, Mortgages- Analyste AQ, Hypothèques",
-   "location": "Canada (Remote)",
-   "url": "https://ats.rippling.com/nesto/jobs/f803872e-9d19-4dbf-b595-54e80c7c1a16",
-   "first_seen": "2026-11-06",
-   "category": "Other"
-  },
-  {
    "company": "Valsoft Corporation",
    "logo": "logos/valsoftcorp.com.png",
    "title": "Ingénieur.e IA I | AI Engineer I",
@@ -3271,16 +3218,6 @@
    "first_seen": "2026-11-06",
    "posted": "2026-11-06",
    "category": "AI/ML"
-  },
-  {
-   "company": "Ubisoft",
-   "logo": "logos/ubisoft.com.png",
-   "title": "UI Programmer",
-   "location": "Saguenay, QC, Canada",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000160212611",
-   "first_seen": "2026-11-06",
-   "posted": "2026-11-06",
-   "category": "Other"
   },
   {
    "company": "TikTok",
@@ -3701,27 +3638,8 @@
    "category": "SDE"
   },
   {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "Working Level Systems Engineer – ISTAR",
-   "location": "Ottawa, ON, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000159684389",
-   "first_seen": "2026-11-04",
-   "posted": "2026-11-04",
-   "category": "SDE"
-  },
-  {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "Junior Systems Engineer – ISTAR",
-   "location": "Ottawa, ON, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000159681119",
-   "first_seen": "2026-11-04",
-   "posted": "2026-11-04",
-   "category": "SDE"
-  },
-  {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "Production Engineer",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/bZcBJfDPB8/Production-Engineer",
@@ -3836,15 +3754,6 @@
    "title": "Software Engineer I - Remote Eligible",
    "location": "Remote - USA",
    "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
-   "first_seen": "2026-11-03",
-   "posted": "2026-11-03",
-   "category": "SDE"
-  },
-  {
-   "company": "Shield",
-   "title": "New Grad: Software Engineer I",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/1bP",
    "first_seen": "2026-11-03",
    "posted": "2026-11-03",
    "category": "SDE"
@@ -4021,1276 +3930,6 @@
    "category": "Other"
   },
   {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Transaction Platform",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15W",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Recommendation Infrastructure",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17l",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Media Engine (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17c",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Global CRM",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16M",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Foundation Platform (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/175",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Foundation Platform",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/177",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Business Integrity",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17g",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Ads Interface",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16g",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer, Ads Infra",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16q",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Video-on-Demand Algorithm) (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16R",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Video-on-Demand Algorithm)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/176",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (TikTok AI Search & Visual Search Infra Team)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16A",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Recommendation Architecture, Feeds Infrastructure)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/170",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Global E-commerce-Search)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16s",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Data Arch - E-commerce)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15Z",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Data Arch - E-commerce)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16Q",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Ads Measurement Signal Technology)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16F",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Engineer (Ads Delivery)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16E",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Software Development Engineer (TikTok - Testing - Growth)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/178",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Site Reliability Engineer (Global SRE)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15T",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Self-Built Engineer, CDN Platform",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16L",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Self-Built Engineer (CDN Platform) (Master's)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16P",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Self-Built Engineer (CDN Platform)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16f",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Research Scientist, TikTok Recommendation",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15V",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Research"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Research Scientist, Monetization Technology - Business Integrity (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16l",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Research"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Recommendation Architecture AI/ML Infrastructure Engineer, Data-Arch-TikTok Live",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16x",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning MLOps Engineer",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16J",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, TikTok Vertical Recommendation",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17h",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, TikTok Trust and Safety",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16k",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, TikTok Trust and Safety",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16p",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, TikTok Recommendation",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15X",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, Performance Monetization",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16B",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, Monetization Technology - Ads Core Global",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16Z",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Mall",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16r",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Live",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16e",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Foundation",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16b",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Foundation",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16m",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Governance",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16o",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Governance",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16W",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, Commerce Ads",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/162",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, Brand Ads (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16D",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, Ads Delivery",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/172",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer (Search Ads)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16h",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation/Search Alliance)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/161",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation/Search Alliance)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/164",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation Mall)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/163",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer (Ads Targeting)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16C",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: LLM Post-training Engineer (Research & Product)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16Y",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: LLM Post-Training Engineer (Research & Product) (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/171",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Fullstack Software Engineer, Global E-commerce",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/16z",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Frontend Software Engineer (Global CRM)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15O",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Frontend Software Engineer (Ads Interface)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16n",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Data Scientist (Multimedia) (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16O",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Data Engineer, Monetization Data",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/160",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Data Engineer, Data Platform - Global Live",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/174",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Big Data Engineer, TikTok Recommendation Architecture",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17m",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Privacy and Security - Product",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17a",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Security"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Global E-commerce",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16y",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Emerging Products & AI Safety",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15M",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Data Lifecycle Management",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17i",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Creation Platform (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17k",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Creation Platform",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16T",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer, Business Governance",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15K",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer (Trust & Safety)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16d",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer (TikTok-PGC-Digital Content Center)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15N",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer (Global E-commerce)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/17b",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Software Engineer (Feed Safety)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15R",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: Backend Engineer, TikTok Vertical Recommendation Architecture",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/17d",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: AI Systems Engineer (AI Code Infrastructure-Agentic Ops US)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16t",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: AI Software Engineer (TikTok-PGC-OGC&Creator Strategy)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15P",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "TikTok",
-   "logo": "logos/tiktok.com.png",
-   "title": "New Grad 2027: AI Infra Engineer (Recommendation & LLM)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/16U",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Visual Generation & Multimodal Evaluation Machine Learning Engineer",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14X",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Visual Generation & Multimodal Evaluation Machine Learning Engineer",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15h",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Test Software Engineer, Douyin Research and Development Middle Platform",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15C",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer, Traffic Infrastructure",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15D",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer, AML-Engine-Orchestration",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/14W",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer, AI Infra Compute (Master's)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15p",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer - AI Agent Infra (Security Engineering)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/151",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Security"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer (Data-Infrastructure-Network-Application Network-Global Traffic Architecture)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14O",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer (AML-Engine-Orchestration)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14Y",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer (AML-Engine-Forge Platform)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15f",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer (AI Infrastructure-Compute Efficiency & Scheduling)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15l",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Engineer (AI Infrastructure — Compute Efficiency & Scheduling)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15g",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Software Development Engineer (Intent-Based Networking)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15B",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Site Reliability Graduate (Data Infrastructure)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15y",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Other"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist, Seed Model-Alignment&Preparedness",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14H",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Research"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist, Seed Model - Vision",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14S",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Research"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist, Seed Model - AI Foundation Model Infrastructure",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/14I",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist, Seed Model - AI Foundation Model Infrastructure",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14J",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist (Seed Model - Speech)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/157",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Research"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist (Seed Model - Multimodal Interaction & World Model)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14Z",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Research"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist (Seed Model - LLM)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14M",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Research Scientist (ML Recommendation Systems)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15c",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Production System Engineer (Server Management)",
-   "location": "New York, NY",
-   "url": "https://go.vansh.nyc/156",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Production System Engineer (Server Management)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15q",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Product Security Engineer (Security BP)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15n",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Security"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Network Engineer, Physical Network Infra",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15A",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14K",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform (Master's)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/14L",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15d",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15e",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/150",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform (Master's)",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/153",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/14P",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Machine Learning System Scheduling Engineer (Applied Machine Learning)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14V",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Risk Control",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/14Q",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Risk Control",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14T",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer, AML-Engine-Orchestration",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/14N",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Machine Learning Engineer (AML-Engine-Orchestration)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15r",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Machine Learning Backend Engineer (AML MLDev)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14R",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Large Language Model Training System Engineer (Applied Machine Learning)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15o",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Large Language Model Inference System Engineer (Applied Machine Learning)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15a",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: LLM/AI Ops Development Engineer (Data Center Networking)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15v",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: LLM Backend Engineer (Applied Machine Learning)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15m",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Infrastructure Delivery Engineer (Server Delivery)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/155",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Dev AI Software Engineer (Dev Infra US)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15b",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Backend and Infra Software Engineer (Dev Infra US)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15w",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Backend Inference Runtime Engineer (AML Inference)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/14U",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Backend Inference Framework Engineer (AML Inference)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/152",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Backend Development Engineer (Infrastructure Platform Delivery)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15z",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Agent Evaluation & Evolution Machine Learning Engineer",
-   "location": "Seattle, WA",
-   "url": "https://go.vansh.nyc/15i",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: Agent Evaluation & Evolution Machine Learning Engineer",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15k",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "AI/ML"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: ASIC Design Engineer (Video Silicon IP) (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15x",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: ASIC Design Engineer (Video Silicon IP)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15t",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: AI Agent Security Software Engineer (Security Engineering)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/15j",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "Security"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "New Grad 2027: 3D Graphics Innovation Engineer (PICO Foundation-Developer Technology)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/158",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
-   "company": "Amazon",
-   "logo": "logos/amazon.com.png",
-   "title": "New Grad 2027: ASIC Engineer I, Annapurna Labs",
-   "location": "Cupertino, CA",
-   "url": "https://go.vansh.nyc/17n",
-   "first_seen": "2026-11-01",
-   "posted": "2026-11-01",
-   "category": "SDE"
-  },
-  {
    "company": "Ample Insight",
    "logo": "logos/ampleinsight.com.png",
    "title": "AI Engineer (Agentic Systems)",
@@ -5322,6 +3961,7 @@
   },
   {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "Process Engineer - SMT Support",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/OkbCO3LPQu/Process-Engineer-SMT-Support",
@@ -5624,6 +4264,7 @@
   },
   {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "evTOC Applications Engineer",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/bHG6oKZGuj/EvTOC-Applications-Engineer",
@@ -5847,6 +4488,7 @@
   },
   {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "Field Service Engineer, AV",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/v3neeWPYA9/Field-Service-Engineer-AV",
@@ -5855,6 +4497,7 @@
   },
   {
    "company": "Evertz",
+   "logo": "logos/evertz.com.png",
    "title": "Field Service Engineer",
    "location": "Burlington, ON, Canada",
    "url": "https://evertz.applytojob.com/apply/rP7Wr30mg9/Field-Service-Engineer",
@@ -6277,15 +4920,6 @@
    "category": "Research"
   },
   {
-   "company": "Google DeepMind",
-   "logo": "logos/deepmind.google.png",
-   "title": "Student Researcher, BS/MS, Fall 2026",
-   "location": "Waterloo, ON, Canada; Toronto, ON, Canada; Montreal, QC, Canada",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/113855697199735494-student-researcher-bs-ms-fall-2026",
-   "first_seen": "2026-09-15",
-   "category": "Research"
-  },
-  {
    "company": "DoorDash Canada",
    "logo": "logos/doordash.com.png",
    "title": "Software Engineer, Intern (Summer 2027) - TOR",
@@ -6493,16 +5127,6 @@
    "url": "https://jobs.apple.com/en-ca/details/200682548/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR",
    "first_seen": "2026-09-09",
    "posted": "2026-09-09",
-   "category": "SDE"
-  },
-  {
-   "company": "Cerebras",
-   "logo": "logos/cerebras.ai.png",
-   "title": "Distributed Software Engineer",
-   "location": "Toronto, CAN",
-   "url": "https://jobs.ashbyhq.com/cerebras/ada45357-f6bb-452c-a9db-acd9ec33f0aa",
-   "first_seen": "2026-09-08",
-   "posted": "2026-09-08",
    "category": "SDE"
   },
   {
@@ -6742,16 +5366,6 @@
    "location": "Ottawa, ON, Canada",
    "url": "https://jobs.smartrecruiters.com/gdmsi/744000142898171",
    "first_seen": "2026-10-14",
-   "posted": "2026-08-11",
-   "category": "SDE"
-  },
-  {
-   "company": "VersaPay",
-   "logo": "logos/versapay.com.png",
-   "title": "Solutions Engineer",
-   "location": "Canada (Remote)",
-   "url": "https://jobs.lever.co/versapay/736a4ce3-41a9-4c04-8ac9-f48638fb0ba7",
-   "first_seen": "2026-10-13",
    "posted": "2026-08-11",
    "category": "SDE"
   },
@@ -7094,16 +5708,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-06-03",
    "category": "Research"
-  },
-  {
-   "company": "StackAdapt",
-   "logo": "logos/stackadapt.com.png",
-   "title": "Automation Engineer, Agentic Orchestration",
-   "location": "Canada; United States",
-   "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4259075009",
-   "first_seen": "2026-10-13",
-   "posted": "2026-06-02",
-   "category": "SDE"
   },
   {
    "company": "Huawei",
