@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04 09:48 UTC",
- "count": 689,
+ "generated_at": "2026-12-04 18:48 UTC",
+ "count": 685,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 167
+  "responded": 164
  },
  "jobs": [
   {
@@ -13,6 +13,16 @@
    "title": "Software Engineer - Oracle ERP - Junior level",
    "location": "Austin, TX",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W",
+   "first_seen": "2026-12-04",
+   "posted": "2026-12-04",
+   "category": "SDE"
+  },
+  {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
+   "location": "Santa Clara, CA",
+   "url": "https://go.vansh.nyc/1Sd",
    "first_seen": "2026-12-04",
    "posted": "2026-12-04",
    "category": "SDE"
@@ -182,16 +192,6 @@
    "category": "SDE"
   },
   {
-   "company": "Microsoft",
-   "logo": "logos/microsoft.com.png",
-   "title": "Software Engineer - Red Team",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
-   "first_seen": "2026-12-03",
-   "posted": "2026-12-03",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "Researcher - Physical AI",
@@ -226,16 +226,6 @@
    "title": "New Grad: Forward Deployed Engineer",
    "location": "San Francisco, CA",
    "url": "https://go.vansh.nyc/1PU",
-   "first_seen": "2026-12-03",
-   "posted": "2026-12-03",
-   "category": "SDE"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer in Test, Remote in Canada",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/Software-Developer-in-Test--Remote-in-Canada_2031137-1",
    "first_seen": "2026-12-03",
    "posted": "2026-12-03",
    "category": "SDE"
@@ -314,16 +304,6 @@
    "first_seen": "2026-12-04",
    "posted": "2026-12-02",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
   },
   {
    "company": "Tesla",
@@ -2991,15 +2971,6 @@
    "company": "Planview",
    "title": "Software Engineer I",
    "location": "Vancouver, Canada",
-   "url": "https://go.vansh.nyc/1wo",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "SDE"
-  },
-  {
-   "company": "Planview",
-   "title": "Software Engineer I",
-   "location": "Vancouver, Canada",
    "url": "https://go.vansh.nyc/1wp",
    "first_seen": "2026-11-12",
    "posted": "2026-11-12",
@@ -4166,16 +4137,6 @@
    "category": "SDE"
   },
   {
-   "company": "eBay",
-   "logo": "logos/ebay.com.png",
-   "title": "MTS 2, Software Engineer, AI Platform",
-   "location": "Toronto, Canada",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Toronto/Senior-Software-Engineer--AI-Platform_R0075658",
-   "first_seen": "2026-10-28",
-   "posted": "2026-10-28",
-   "category": "AI/ML"
-  },
-  {
    "company": "Genetec",
    "logo": "logos/genetec.com.png",
    "title": "Développeur(euse) logiciel / Software Developer - Clearance",
@@ -4545,7 +4506,7 @@
    "company": "Gaiia",
    "logo": "logos/gaiia.com.png",
    "title": "Forward Deployed Engineer (FDE)",
-   "location": "Remote (Canada); Remote (United States)",
+   "location": "Remote (United States); Remote (Canada)",
    "url": "https://ats.rippling.com/gaiias-open-positions/jobs/56e20470-0648-4e6a-a2c4-acf907196110",
    "first_seen": "2026-10-14",
    "category": "SDE"
