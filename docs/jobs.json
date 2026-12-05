@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05 09:48 UTC",
- "count": 673,
+ "generated_at": "2026-12-05 18:40 UTC",
+ "count": 668,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 163
+  "responded": 158
  },
  "jobs": [
   {
@@ -423,16 +423,6 @@
    "category": "SDE"
   },
   {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
-   "posted": "2026-12-03",
-   "category": "SDE"
-  },
-  {
    "company": "Cotiviti",
    "title": "Associate Software Engineer",
    "location": "Remote - USA",
@@ -469,16 +459,6 @@
    "first_seen": "2026-12-04",
    "posted": "2026-12-02",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
   },
   {
    "company": "Tesla",
@@ -761,16 +741,6 @@
    "first_seen": "2026-12-02",
    "posted": "2026-12-01",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
   },
   {
    "company": "Marvell",
@@ -3530,16 +3500,6 @@
    "category": "SDE"
   },
   {
-   "company": "Microsoft",
-   "logo": "logos/microsoft.com.png",
-   "title": "Software Engineer",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-09",
-   "category": "SDE"
-  },
-  {
    "company": "AO Globe Life",
    "title": "Business Insights Assistant – Entry Level - Start Your Career",
    "location": "Remote in USA",
@@ -3709,6 +3669,15 @@
    "category": "AI/ML"
   },
   {
+   "company": "StubHub",
+   "title": "Software Engineer I - New Grad - Consumer Experience",
+   "location": "New York City, NY",
+   "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101",
+   "first_seen": "2026-11-06",
+   "posted": "2026-11-06",
+   "category": "SDE"
+  },
+  {
    "company": "Priceline",
    "title": "Associate Software Engineer",
    "location": "New York City, NY",
@@ -3769,15 +3738,6 @@
    "location": "Seattle, WA",
    "url": "https://www.amazon.jobs/jobs/10597677/apply",
    "first_seen": "2026-11-12",
-   "posted": "2026-11-05",
-   "category": "SDE"
-  },
-  {
-   "company": "StubHub",
-   "title": "Software Engineer New Grad - Consumer Experience",
-   "location": "NYC",
-   "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101",
-   "first_seen": "2026-11-06",
    "posted": "2026-11-05",
    "category": "SDE"
   },
@@ -3886,15 +3846,6 @@
    "first_seen": "2026-11-05",
    "posted": "2026-11-05",
    "category": "Security"
-  },
-  {
-   "company": "StubHub",
-   "title": "New Grad: Software Engineer I, Consumer Experience",
-   "location": "New York, NY",
-   "url": "https://go.vansh.nyc/1iQ",
-   "first_seen": "2026-11-05",
-   "posted": "2026-11-05",
-   "category": "SDE"
   },
   {
    "company": "Genetec",
