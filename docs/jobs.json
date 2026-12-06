@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06 08:13 UTC",
- "count": 665,
+ "generated_at": "2026-12-06 17:14 UTC",
+ "count": 663,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 159
+  "responded": 158
  },
  "jobs": [
   {
@@ -145,6 +145,16 @@
    "title": "Software Test Engineer I",
    "location": "Mississauga, Canada",
    "url": "https://engineering-appliedmedical.icims.com/jobs/16877/job",
+   "first_seen": "2026-12-06",
+   "posted": "2026-12-04",
+   "category": "SDE"
+  },
+  {
+   "company": "Applied Materials",
+   "logo": "logos/appliedmaterials.com.png",
+   "title": "Software Engineer",
+   "location": "Santa Clara, CA",
+   "url": "https://go.vansh.nyc/1Tv",
    "first_seen": "2026-12-06",
    "posted": "2026-12-04",
    "category": "SDE"
@@ -533,6 +543,16 @@
    "location": "Sunnyvale, CA",
    "url": "https://go.vansh.nyc/1PT",
    "first_seen": "2026-12-03",
+   "posted": "2026-12-03",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer (hybrid)",
+   "location": "Vancouver, British Columbia, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/Software-Developer--hybrid-_2024453",
+   "first_seen": "2026-10-16",
    "posted": "2026-12-03",
    "category": "SDE"
   },
@@ -1600,16 +1620,6 @@
    "category": "SDE"
   },
   {
-   "company": "Microsoft",
-   "logo": "logos/microsoft.com.png",
-   "title": "Software Engineer-Securing AI",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
-   "first_seen": "2026-11-24",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
    "company": "Maya HTT",
    "logo": "logos/mayahtt.com.jpg",
    "title": "NX CAD application engineer",
@@ -1656,16 +1666,6 @@
    "location": "Remote; Montreal, Quebec, Canada; Trois-Rivières, Quebec, Canada",
    "url": "https://apply.workable.com/valsoft-corp/j/B861A5DF14/",
    "first_seen": "2026-10-13",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer I (Full Time) - Canada",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer-I--Full-Time----Canada_2028166",
-   "first_seen": "2026-10-08",
    "posted": "2026-11-24",
    "category": "SDE"
   },
@@ -1724,26 +1724,6 @@
    "first_seen": "2026-11-23",
    "posted": "2026-11-23",
    "category": "Other"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
-   "first_seen": "2026-10-21",
-   "posted": "2026-11-23",
-   "category": "SDE"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019426",
-   "first_seen": "2026-10-07",
-   "posted": "2026-11-23",
-   "category": "SDE"
   },
   {
    "company": "Amazon",
