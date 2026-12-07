@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07 04:27 UTC",
- "count": 662,
+ "generated_at": "2026-12-07 16:02 UTC",
+ "count": 655,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 163
+  "responded": 158
  },
  "jobs": [
   {
@@ -502,12 +502,12 @@
   {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
-   "title": "Researcher - Physical AI",
+   "title": "Researcher - Machine Learning",
    "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-physical-ai-4",
+   "url": "https://huaweicanada.recruitee.com/o/researcher-machine-learning-6",
    "first_seen": "2026-12-03",
    "posted": "2026-12-03",
-   "category": "Research"
+   "category": "AI/ML"
   },
   {
    "company": "Huawei",
@@ -916,15 +916,6 @@
    "category": "Other"
   },
   {
-   "company": "Morgan Stanley",
-   "title": "Frontend Software Engineer",
-   "location": "NYC",
-   "url": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262",
-   "first_seen": "2026-12-01",
-   "posted": "2026-12-01",
-   "category": "SDE"
-  },
-  {
    "company": "Coco Robotics",
    "title": "System Software Engineer",
    "location": "Palo Alto, CA; SF; LA; United States",
@@ -991,16 +982,6 @@
    "first_seen": "2026-12-03",
    "posted": "2026-11-30",
    "category": "Other"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-30",
-   "category": "SDE"
   },
   {
    "company": "NVIDIA",
@@ -1710,16 +1691,6 @@
    "category": "SDE"
   },
   {
-   "company": "GlobalFoundries",
-   "logo": "logos/gf.com.png",
-   "title": "Analyst New Grad - Data Systems and Automation",
-   "location": "Austin, TX",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604458",
-   "first_seen": "2026-11-28",
-   "posted": "2026-11-23",
-   "category": "Other"
-  },
-  {
    "company": "Apple",
    "logo": "logos/apple.com.png",
    "title": "New Grad 2027: Engineer Evolve Services Rotation Program",
@@ -1764,16 +1735,6 @@
    "first_seen": "2026-11-23",
    "posted": "2026-11-23",
    "category": "Other"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
-   "first_seen": "2026-10-21",
-   "posted": "2026-11-23",
-   "category": "SDE"
   },
   {
    "company": "Cisco",
@@ -3441,16 +3402,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
-   "posted": "2026-11-11",
-   "category": "SDE"
-  },
-  {
    "company": "Zip",
    "logo": "logos/ziphq.com.png",
    "title": "Software Engineer, Backend (All Levels)",
@@ -3978,16 +3929,6 @@
    "category": "SDE"
   },
   {
-   "company": "ShyftLabs",
-   "logo": "logos/shyftlabs.io.png",
-   "title": "Forward - Security Engineer, Network & Infrastructure Security",
-   "location": "Toronto, Ontario",
-   "url": "https://jobs.lever.co/shyftlabs/6aea6065-7f60-48bf-92e1-d119d4bcef39",
-   "first_seen": "2026-10-27",
-   "posted": "2026-10-27",
-   "category": "Security"
-  },
-  {
    "company": "Nutanix",
    "logo": "logos/nutanix.com.png",
    "title": "Forward Deployed Engineer - Ph.D. Early Career - AI Inference",
@@ -4209,16 +4150,6 @@
    "first_seen": "2026-10-15",
    "posted": "2026-10-15",
    "category": "Research"
-  },
-  {
-   "company": "Equitable Bank",
-   "logo": "logos/equitablebank.ca.png",
-   "title": "AV & Event Production Engineer",
-   "location": "Toronto",
-   "url": "https://jobs.lever.co/eqbank/618de7c9-517a-423f-b5fd-3e75edf989d3",
-   "first_seen": "2026-10-15",
-   "posted": "2026-10-15",
-   "category": "SDE"
   },
   {
    "company": "Equitable Bank",
