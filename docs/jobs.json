@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08 05:03 UTC",
- "count": 655,
+ "generated_at": "2026-12-08 16:45 UTC",
+ "count": 654,
  "stats": {
   "sources": 180,
   "ats": 27,
@@ -23,6 +23,25 @@
    "location": "Toronto, CA",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147695",
    "first_seen": "2026-12-08",
+   "category": "SDE"
+  },
+  {
+   "company": "General Dynamics Mission Systems Canada",
+   "logo": "logos/gdmissionsystems.com.png",
+   "title": "Quality Engineering Specialist ",
+   "location": "Ottawa, ON, Canada",
+   "url": "https://jobs.smartrecruiters.com/gdmsi/744000166004480",
+   "first_seen": "2026-12-08",
+   "posted": "2026-12-08",
+   "category": "SDE"
+  },
+  {
+   "company": "Amdocs",
+   "title": "Graduate Software Engineer - Java - Linux",
+   "location": "Brampton, ON, Canada",
+   "url": "https://amdocs.eightfold.ai/careers/job/563431015330968",
+   "first_seen": "2026-12-08",
+   "posted": "2026-12-08",
    "category": "SDE"
   },
   {
@@ -546,15 +565,6 @@
    "location": "Waterloo, Canada",
    "url": "https://jobs.apple.com/en-ca/details/200697739/software-development-engineer-proactive-intelligence-infrastructure?team=SFTWR",
    "first_seen": "2026-12-04",
-   "posted": "2026-12-03",
-   "category": "SDE"
-  },
-  {
-   "company": "Zebra Technologies",
-   "title": "Software Developer 1",
-   "location": "Montreal, QC, Canada",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225",
-   "first_seen": "2026-12-03",
    "posted": "2026-12-03",
    "category": "SDE"
   },
@@ -3061,6 +3071,15 @@
    "category": "AI/ML"
   },
   {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer",
+   "location": "Seattle, WA; Chicago, IL",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
+   "first_seen": "2026-11-24",
+   "posted": "2026-11-12",
+   "category": "SDE"
+  },
+  {
    "company": "Twitch",
    "logo": "logos/twitch.tv.png",
    "title": "Software Engineer I - Commerce",
@@ -3069,15 +3088,6 @@
    "first_seen": "2026-11-13",
    "posted": "2026-11-12",
    "category": "SDE"
-  },
-  {
-   "company": "Pragmatike",
-   "title": "Research Engineer - Synthetic Data",
-   "location": "SF; Remote in USA; Remote in Singapore; Singapore",
-   "url": "https://jobs.ashbyhq.com/pragmatike/e51d910a-a3e6-459d-b3b5-ffa1d300c256/application?embed=true",
-   "first_seen": "2026-11-13",
-   "posted": "2026-11-12",
-   "category": "Research"
   },
   {
    "company": "Bask",
@@ -4560,16 +4570,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "Quality Engineering Specialist ",
-   "location": "Ottawa, ON, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000152229620",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-28",
-   "category": "SDE"
-  },
-  {
    "company": "Lyft",
    "logo": "logos/lyft.com.png",
    "title": "Industrialization Engineer Intern (Summer 2027)",
@@ -4964,16 +4964,6 @@
    "first_seen": "2026-10-20",
    "posted": "2026-09-04",
    "category": "Other"
-  },
-  {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "System Engineering Analyst",
-   "location": "Calgary, AB, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000147558794",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-04",
-   "category": "SDE"
   },
   {
    "company": "DoorDash Canada",
