@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09 02:11 UTC",
- "count": 656,
+ "generated_at": "2026-12-09 14:54 UTC",
+ "count": 658,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 164
+  "responded": 158
  },
  "jobs": [
   {
@@ -25,6 +25,82 @@
    "url": "https://jobs.scotiabank.com/job/Toronto-AI-Security-Engineer-ON-M5H-1H1/608802617/",
    "first_seen": "2026-12-09",
    "category": "Security"
+  },
+  {
+   "company": "Rivian",
+   "logo": "logos/rivian.com.png",
+   "title": "New Grad 2027: AI Platform, Autonomy",
+   "location": "Palo Alto, CA",
+   "url": "https://go.vansh.nyc/1VO",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "AI/ML"
+  },
+  {
+   "company": "NewsBreak",
+   "title": "New Grad: Data Infrastructure Engineer",
+   "location": "Mountain View, CA",
+   "url": "https://go.vansh.nyc/1VB",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "NewsBreak",
+   "title": "New Grad: Data Infra Engineer",
+   "location": "Mountain View, CA",
+   "url": "https://go.vansh.nyc/1VA",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "NewsBreak",
+   "title": "Data Infrastructure Engineer New Grad",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "NewsBreak",
+   "title": "Data Infra Engineer New Grad",
+   "location": "Mountain View, CA",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "ByteDance",
+   "logo": "logos/bytedance.com.png",
+   "title": "Software Engineer Graduate - GPU Resource Efficiency",
+   "location": "San Jose, CA",
+   "url": "https://jobs.bytedance.com/en/position/7717152533458979125/detail",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "ByteDance",
+   "logo": "logos/bytedance.com.png",
+   "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+   "location": "San Jose, CA",
+   "url": "https://go.vansh.nyc/1VE",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "ByteDance",
+   "logo": "logos/bytedance.com.png",
+   "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+   "location": "Seattle, WA",
+   "url": "https://go.vansh.nyc/1VF",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-09",
+   "category": "SDE"
   },
   {
    "company": "USAA",
@@ -199,21 +275,32 @@
    "category": "SDE"
   },
   {
-   "company": "Amdocs",
-   "title": "Graduate Software Engineer - Java - Linux",
-   "location": "Brampton, ON, Canada",
-   "url": "https://amdocs.eightfold.ai/careers/job/563431015330968",
-   "first_seen": "2026-12-08",
-   "posted": "2026-12-08",
-   "category": "SDE"
-  },
-  {
    "company": "CVS Health",
    "title": "Full-Stack Engineer Training Program - June 2027 Cohort",
    "location": "Remote - Connecticut, USA +24",
    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/CT---Work-from-home/Full-Stack-Engineer-Training-Program---June-2027-Cohort_R1066830",
    "first_seen": "2026-10-25",
    "posted": "2026-12-08",
+   "category": "SDE"
+  },
+  {
+   "company": "BlackBerry",
+   "logo": "logos/blackberry.com.png",
+   "title": "QNX Cybersecurity Analyst",
+   "location": "Ottawa, Ontario",
+   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-07",
+   "category": "Security"
+  },
+  {
+   "company": "Astera Labs",
+   "logo": "logos/asteralabs.com.png",
+   "title": "New Grad 2027: Platform Software Diagnostics Engineer",
+   "location": "San Jose, CA",
+   "url": "https://go.vansh.nyc/1VI",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-07",
    "category": "SDE"
   },
   {
@@ -807,16 +894,6 @@
    "category": "SDE"
   },
   {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
-   "posted": "2026-12-03",
-   "category": "SDE"
-  },
-  {
    "company": "NewsBreak",
    "title": "New Grad: Data Infra Engineer",
    "location": "Mountain View, CA",
@@ -824,16 +901,6 @@
    "first_seen": "2026-12-04",
    "posted": "2026-12-02",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
   },
   {
    "company": "Tesla",
@@ -1100,16 +1167,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
-  },
-  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -1233,16 +1290,6 @@
    "first_seen": "2026-12-03",
    "posted": "2026-11-30",
    "category": "Other"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-30",
-   "category": "SDE"
   },
   {
    "company": "NVIDIA",
@@ -2373,30 +2420,11 @@
    "category": "SDE"
   },
   {
-   "company": "Cadence Design Systems",
-   "title": "Software Engineer Recent Grad - Verification IP Team",
-   "location": "San Jose, CA",
-   "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/SAN-JOSE/Software-Engineering--Verification-IP-Team--Recent-Grad-2026-_R55884",
-   "first_seen": "2026-11-21",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Software Engineer I - Commerce",
    "location": "Seattle, WA",
    "url": "https://www.amazon.jobs/jobs/10607758/apply",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Amazon",
-   "logo": "logos/amazon.com.png",
-   "title": "Post-Silicon Systems Validation Engineer 1",
-   "location": "Austin, TX",
-   "url": "https://amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs",
    "first_seen": "2026-11-20",
    "posted": "2026-11-19",
    "category": "SDE"
@@ -3570,16 +3598,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
-   "posted": "2026-11-11",
-   "category": "SDE"
-  },
-  {
    "company": "Zip",
    "logo": "logos/ziphq.com.png",
    "title": "Software Engineer, Backend (All Levels)",
@@ -3636,6 +3654,15 @@
    "url": "https://apply.workable.com/valsoft-corp/j/7B2B6A4B56/",
    "first_seen": "2026-11-10",
    "posted": "2026-11-10",
+   "category": "SDE"
+  },
+  {
+   "company": "Scotiabank",
+   "logo": "logos/scotiabank.com.png",
+   "title": "Software Engineer",
+   "location": "Toronto, ON, CA, M1L 4S2",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-ON-M1L-4S2/607935317/",
+   "first_seen": "2026-11-10",
    "category": "SDE"
   },
   {
@@ -4489,16 +4516,6 @@
    "first_seen": "2026-10-07",
    "posted": "2026-10-07",
    "category": "SDE"
-  },
-  {
-   "company": "Motive",
-   "logo": "logos/gomotive.com.png",
-   "title": "Security Software Engineer",
-   "location": "Canada - Hybrid",
-   "url": "https://job-boards.greenhouse.io/gomotive/jobs/8831546002",
-   "first_seen": "2026-10-13",
-   "posted": "2026-10-06",
-   "category": "Security"
   },
   {
    "company": "Huawei",
