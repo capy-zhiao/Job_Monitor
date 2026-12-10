@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10 05:33 UTC",
- "count": 675,
+ "generated_at": "2026-12-10 21:24 UTC",
+ "count": 654,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 166
+  "responded": 159
  },
  "jobs": [
   {
@@ -35,10 +35,48 @@
    "category": "SDE"
   },
   {
+   "company": "Maya HTT",
+   "logo": "logos/mayahtt.com.jpg",
+   "title": "QA Analyst",
+   "location": "Montreal, QC, Canada",
+   "url": "https://jobs.ashbyhq.com/maya-htt/ebfc8319-67fa-49af-a17f-3790e11fe199",
+   "first_seen": "2026-12-10",
+   "posted": "2026-12-10",
+   "category": "Other"
+  },
+  {
+   "company": "Deloitte",
+   "title": "New Grad 2027: Tech & Transformation, Engineering",
+   "location": "M5H, Canada",
+   "url": "https://go.vansh.nyc/1WT",
+   "first_seen": "2026-12-10",
+   "posted": "2026-12-10",
+   "category": "SDE"
+  },
+  {
    "company": "DFX5",
    "title": "AWS Developer Entry Level",
    "location": "Alberta, Canada",
    "url": "https://dfx5hq.bamboohr.com/careers/70/",
+   "first_seen": "2026-12-10",
+   "posted": "2026-12-10",
+   "category": "SDE"
+  },
+  {
+   "company": "Asana",
+   "logo": "logos/asana.com.png",
+   "title": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+   "first_seen": "2026-12-10",
+   "posted": "2026-12-10",
+   "category": "SDE"
+  },
+  {
+   "company": "AgentDynamics",
+   "title": "Forward Deployed Software Engineer – Early Career",
+   "location": "SF",
+   "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
    "first_seen": "2026-12-10",
    "posted": "2026-12-10",
    "category": "SDE"
@@ -289,15 +327,6 @@
    "category": "SDE"
   },
   {
-   "company": "Scotiabank",
-   "logo": "logos/scotiabank.com.png",
-   "title": "AI Security Engineer",
-   "location": "Toronto, ON, CA, M5H 1H1",
-   "url": "https://jobs.scotiabank.com/job/Toronto-AI-Security-Engineer-ON-M5H-1H1/608802617/",
-   "first_seen": "2026-12-09",
-   "category": "Security"
-  },
-  {
    "company": "Rivian",
    "logo": "logos/rivian.com.png",
    "title": "New Grad 2027: AI Platform, Autonomy",
@@ -429,15 +458,6 @@
    "first_seen": "2026-12-09",
    "posted": "2026-12-08",
    "category": "SDE"
-  },
-  {
-   "company": "USAA",
-   "title": "Data Scientist 3 Entry Level - Pricing & Product Analytics",
-   "location": "Remote in USA",
-   "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-08",
-   "category": "AI/ML"
   },
   {
    "company": "T-Mobile",
@@ -1346,15 +1366,6 @@
    "category": "SDE"
   },
   {
-   "company": "Citi",
-   "title": "Global Strategy & Macro Group Analyst New Grad",
-   "location": "NYC",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Client---Global-Strategy---Macro-Group--Full-Time-Analyst--New-York-City---US--2027_26985336",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "Other"
-  },
-  {
    "company": "ByteDance",
    "logo": "logos/bytedance.com.png",
    "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
@@ -1546,16 +1557,6 @@
    "category": "Other"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-30",
-   "category": "SDE"
-  },
-  {
    "company": "Qualcomm",
    "title": "FY27 Intern - Embedded Software Engineering Intern - Canada - 16 months",
    "location": "Markham, Canada",
@@ -1679,16 +1680,6 @@
    "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
    "first_seen": "2026-11-29",
    "posted": "2026-11-29",
-   "category": "SDE"
-  },
-  {
-   "company": "Marvell",
-   "logo": "logos/marvell.com.png",
-   "title": "Software/Firmware Engineer Early Career",
-   "location": "Santa Clara, CA",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
-   "first_seen": "2026-11-28",
-   "posted": "2026-11-27",
    "category": "SDE"
   },
   {
@@ -2032,16 +2023,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Engineer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-25",
-   "category": "SDE"
-  },
-  {
    "company": "AMD",
    "logo": "logos/amd.com.png",
    "title": "Software Development Engineer (1 year contract)",
@@ -2057,16 +2038,6 @@
    "location": "MARKHAM, Ontario, Canada",
    "url": "https://careers.amd.com/careers-home/jobs/98337",
    "first_seen": "2026-11-25",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Developer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-   "first_seen": "2026-11-21",
-   "posted": "2026-11-25",
    "category": "SDE"
   },
   {
@@ -2279,6 +2250,16 @@
    "location": "Remote; Montreal, Quebec, Canada; Trois-Rivières, Quebec, Canada",
    "url": "https://apply.workable.com/valsoft-corp/j/B861A5DF14/",
    "first_seen": "2026-10-13",
+   "posted": "2026-11-24",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer I (Full Time) - Canada",
+   "location": "Ottawa, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer-I--Full-Time----Canada_2028166",
+   "first_seen": "2026-10-08",
    "posted": "2026-11-24",
    "category": "SDE"
   },
@@ -3244,16 +3225,6 @@
    "category": "Research"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Engineer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-17",
-   "category": "SDE"
-  },
-  {
    "company": "The Federal Reserve System",
    "title": "Quantitative Fellow",
    "location": "Boston, MA; Washington, DC; SF; Cleveland, OH; Philadelphia, PA; Richmond, VA; Charlotte, NC; St. Louis, MO; NYC; Minneapolis, MN; Atlanta, GA",
@@ -3496,16 +3467,6 @@
    "first_seen": "2026-11-12",
    "posted": "2026-11-12",
    "category": "Research"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "AI/ML Layout Engineering Intern (Winter 2027)",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "AI/ML"
   },
   {
    "company": "Bask Health",
@@ -3832,16 +3793,6 @@
    "category": "SDE"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
-   "posted": "2026-11-11",
-   "category": "SDE"
-  },
-  {
    "company": "Zip",
    "logo": "logos/ziphq.com.png",
    "title": "Software Engineer, Backend (All Levels)",
@@ -3849,15 +3800,6 @@
    "url": "https://jobs.ashbyhq.com/zip/4f2ba8b4-144e-43c8-a83d-72ea40f70123",
    "first_seen": "2026-09-10",
    "posted": "2026-11-11",
-   "category": "SDE"
-  },
-  {
-   "company": "Zingage",
-   "title": "New Grad: Software Engineer",
-   "location": "New York, NY",
-   "url": "https://go.vansh.nyc/1rE",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
    "category": "SDE"
   },
   {
@@ -3899,69 +3841,6 @@
    "category": "SDE"
   },
   {
-   "company": "SambaNova",
-   "title": "New Grad: Runtime Engineer",
-   "location": "Austin, TX; San Jose, CA",
-   "url": "https://go.vansh.nyc/1qp",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
-   "company": "SambaNova",
-   "title": "New Grad: Physical Design Engineer",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/1qo",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
-   "company": "SambaNova",
-   "title": "New Grad: Machine Learning Engineer",
-   "location": "Austin, TX; San Jose, CA",
-   "url": "https://go.vansh.nyc/1qm",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "AI/ML"
-  },
-  {
-   "company": "SambaNova",
-   "title": "New Grad: ML Infrastructure Engineer",
-   "location": "Austin, TX; San Jose, CA",
-   "url": "https://go.vansh.nyc/1qn",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "AI/ML"
-  },
-  {
-   "company": "SambaNova",
-   "title": "New Grad: Design Verification Engineer",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/1ql",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
-   "company": "SambaNova",
-   "title": "New Grad: Compiler Engineer",
-   "location": "Austin, TX; San Jose, CA",
-   "url": "https://go.vansh.nyc/1qk",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
-   "company": "SambaNova",
-   "title": "New Grad: Cloud Platform Engineer",
-   "location": "Austin, TX; San Jose, CA",
-   "url": "https://go.vansh.nyc/1qj",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
    "company": "Dropbox",
    "logo": "logos/dropbox.com.png",
    "title": "Security Engineer, IAM",
@@ -3970,15 +3849,6 @@
    "first_seen": "2026-11-10",
    "posted": "2026-11-10",
    "category": "Security"
-  },
-  {
-   "company": "Domino",
-   "title": "New Grad 2027: Software Engineer",
-   "location": "New York, NY",
-   "url": "https://go.vansh.nyc/1q7",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
   },
   {
    "company": "CSC Generation",
@@ -4000,52 +3870,12 @@
    "category": "Security"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Embedded Software Engineer",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-software-engineer_R031266",
-   "first_seen": "2026-09-23",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
    "company": "Canadian Bank Note",
    "logo": "logos/cbnco.com.png",
    "title": "Head of Platform Engineering",
    "location": "Ottawa, ON, Canada",
    "url": "https://jobs.smartrecruiters.com/canadianbanknotecompany/744000160616275",
    "first_seen": "2026-11-09",
-   "posted": "2026-11-09",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Routing/IP Software Engineer  - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
-   "first_seen": "2026-10-28",
-   "posted": "2026-11-09",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "SVT/PV Engineer 1 - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622",
-   "first_seen": "2026-09-23",
-   "posted": "2026-11-09",
-   "category": "SDE"
-  },
-  {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Photonic Card Software Developer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
-   "first_seen": "2026-09-23",
    "posted": "2026-11-09",
    "category": "SDE"
   },
@@ -4492,16 +4322,6 @@
    "category": "SDE"
   },
   {
-   "company": "Affirm",
-   "logo": "logos/affirm.com.png",
-   "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote Canada",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
-   "first_seen": "2026-10-15",
-   "posted": "2026-10-15",
-   "category": "SDE"
-  },
-  {
    "company": "nesto",
    "logo": "logos/nesto.ca.png",
    "title": "Salesforce QA Automation Developer",
@@ -4804,16 +4624,6 @@
    "first_seen": "2026-10-20",
    "posted": "2026-09-29",
    "category": "Other"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Développeur(se) logiciel, imagerie médicale / Software Developer (PACS)",
-   "location": "Remote; Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/ED4A93A970/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-29",
-   "category": "SDE"
   },
   {
    "company": "eBay",
@@ -5830,16 +5640,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-05-11",
    "category": "Security"
-  },
-  {
-   "company": "Cerebras",
-   "logo": "logos/cerebras.ai.png",
-   "title": "Software Engineer - New Grad 2026",
-   "location": "Toronto, CAN",
-   "url": "https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac",
-   "first_seen": "2026-09-01",
-   "posted": "2026-05-11",
-   "category": "SDE"
   },
   {
    "company": "Cerebras",
