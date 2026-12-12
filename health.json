@@ -1,86 +1,87 @@
 {
  "1Password": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "2K": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "AMD": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "AMD (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Absolute Security": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Adobe": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Affirm": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Amazon": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Amazon (Science)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Amazon (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ample Insight": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ampliwork, Inc": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Anthropic": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Apple": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Apple (ML/Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Arctic Wolf": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-11"
  },
  "Asana": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Autodesk": {
   "empty_since": "2026-11-05",
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-10",
-  "reported_empty": true
+  "reported_empty": true,
+  "reported_fail": true
  },
  "Auvik": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "BMO": {
-  "fail_runs": 23,
+  "fail_runs": 24,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-30",
   "reported_fail": true
@@ -88,696 +89,704 @@
  "BinSentry": {
   "fail_runs": 0,
   "last_error": "HTTP Error 404: Not Found",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "BlackBerry": {
-  "fail_runs": 12,
+  "fail_runs": 13,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-06",
   "reported_fail": true
  },
  "BlackBerry (Security)": {
-  "fail_runs": 3,
+  "fail_runs": 4,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-09",
   "reported_fail": true
  },
  "Borealis AI (RBC)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "CIBC": {
   "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Calico": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Canadian Bank Note": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Capital One": {
   "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Carta": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Censys": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Cerebras": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Cerebras (US new grad)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ciena": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-10"
+  "last_ok": "2026-12-10",
+  "reported_fail": true
  },
  "Cisco": {
   "empty_since": "2026-12-04",
   "fail_runs": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "reported_empty": true
  },
  "Cisco (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Citylogix": {
   "fail_runs": 0,
   "last_error": "HTTP Error 404: Not Found",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Cloudflare": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Cognition": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Cohere": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Coinbase": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "CrowdStrike": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-11"
  },
  "Cursor": {
-  "fail_runs": 22,
+  "fail_runs": 23,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
  },
  "D-Wave Quantum": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "D2L": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "DRW": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Databricks": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Datadog": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Decagon": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Descartes": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Diligent": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "DoorDash": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "DoorDash Canada": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Dropbox": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Duolingo": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Encore Auctions": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Equitable Bank": {
   "fail_runs": 0,
   "last_error": "The read operation timed out",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ericsson": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Evertz": {
   "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Faire": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Feathery": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Financeit": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "FlightHub": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Fortinet": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Fortinet (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Gaiia": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "General Dynamics Mission Systems Canada": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Genetec": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Geotab": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "GitHub New-Grad Lists": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Glia": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Google": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Google (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Google DeepMind": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Google Fiber": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Harvey": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "HighlightTA": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Hootsuite": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Huawei": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "IBM Canada": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ideogram": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Instacart": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Intel": {
   "empty_since": "2026-10-20",
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-10",
-  "reported_empty": true
+  "reported_empty": true,
+  "reported_fail": true
  },
  "Interac": {
-  "fail_runs": 21,
+  "fail_runs": 22,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-01",
   "reported_fail": true
  },
  "Intrinsic": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Isomorphic Labs": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Kinaxis": {
   "fail_runs": 0,
   "last_error": "HTTP Error 406: Not Acceptable",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Kraken Robotics": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "LawDepot": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Liberty Mutual Canada": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Linear": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Lyft": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Magical": {
-  "fail_runs": 41,
+  "fail_runs": 42,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-24",
   "reported_fail": true
  },
  "Magnet Forensics": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Mastercard": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-10"
+  "last_ok": "2026-12-10",
+  "reported_fail": true
  },
  "Maya HTT": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Meltwater": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Metergy Solutions": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Microsoft": {
-  "fail_runs": 4,
+  "fail_runs": 5,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-09",
   "reported_fail": true
  },
  "Microsoft (Security)": {
-  "fail_runs": 4,
+  "fail_runs": 5,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-09",
   "reported_fail": true
  },
  "Miovision": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Montreal Institute for Learning Algorithms": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Moomoo Canada": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Motive": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Mozilla": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "NVIDIA": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-11"
  },
  "Nascent": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Nesto Cloud": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Netflix": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: TOO MANY REQUESTS",
   "last_ok": "2026-12-11"
  },
  "Nokia": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Nutanix": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Okta": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "OpenAI": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "OpenAI (US new grad)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "OpenTable": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "OpenText": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "OpenText (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Orennia": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Palantir": {
   "fail_runs": 0,
   "last_error": "The read operation timed out",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Penn Interactive": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Perplexity": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Picton Mahoney Asset Management": {
   "fail_runs": 0,
   "last_error": "HTTP Error 404: Not Found",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Pinterest": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Plusgrade": {
   "empty_since": "2026-10-20",
   "fail_runs": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "reported_empty": true
  },
  "Pogo": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "PointClickCare": {
   "fail_runs": 0,
   "last_error": "The read operation timed out",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Positron": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Power TakeOff": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Promise Robotics": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "PureFacts Financial Solutions": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "RBC": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "RBC (Security)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ramp": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Reddit": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Robinhood": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "SAP": {
-  "fail_runs": 194,
+  "fail_runs": 195,
   "last_error": "HTTP Error 404: Not Found",
   "reported_fail": true
  },
  "SKYTRAC": {
   "empty_since": "2026-11-20",
   "fail_runs": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "reported_empty": true
  },
  "Salesforce": {
   "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Scotiabank": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "ServiceNow": {
   "empty_since": "2026-12-03",
   "fail_runs": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "reported_empty": true
  },
  "Shopify": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "ShyftLabs": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Sierra": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Snap": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-10"
+  "last_ok": "2026-12-10",
+  "reported_fail": true
  },
  "Snowflake": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Sony Pictures Imageworks": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "SpeedyApply 2027 Lists (International)": {
   "fail_runs": 0,
   "last_error": "HTTP Error 503: between bytes timeout",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "SpeedyApply 2027 Lists (USA)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Squarespace": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "StackAdapt": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Stripe": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Superhuman": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "TD": {
-  "fail_runs": 46,
+  "fail_runs": 47,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-22",
   "reported_fail": true
  },
  "TD (Security)": {
-  "fail_runs": 24,
+  "fail_runs": 25,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-29",
   "reported_fail": true
  },
  "Tailscale": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Tenstorrent": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Thomson Reuters": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-10"
+  "last_ok": "2026-12-10",
+  "reported_fail": true
  },
  "Together AI": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Trend Micro": {
-  "fail_runs": 17,
+  "fail_runs": 18,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-04",
   "reported_fail": true
  },
  "Uber": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Ubisoft": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Valsoft Corporation": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Vanta": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "VersaFile": {
   "fail_runs": 0,
   "last_error": "HTTP Error 404: Not Found",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "VersaPay": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Waabi": {
   "fail_runs": 0,
   "last_error": "The read operation timed out",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Waymo": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Waymo (US new grad)": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Wealthsimple": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Webull": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Whc": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Wing": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Xanadu": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "Zip": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "dcbel Inc": {
   "fail_runs": 0,
   "last_error": "HTTP Error 404: Not Found",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "eBay": {
+  "empty_since": "2026-12-12",
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "eBay (Research)": {
+  "empty_since": "2026-12-12",
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "eBay (Security)": {
+  "empty_since": "2026-12-12",
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "eSentire": {
   "fail_runs": 0,
   "last_error": "HTTP Error 503: Service Unavailable",
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "nesto": {
   "fail_runs": 0,
-  "last_ok": "2026-12-11"
+  "last_ok": "2026-12-12"
  },
  "xAI": {
-  "fail_runs": 22,
+  "fail_runs": 23,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
