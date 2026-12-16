@@ -1,12 +1,22 @@
 {
- "generated_at": "2026-12-16 15:51 UTC",
- "count": 654,
+ "generated_at": "2026-12-16 22:56 UTC",
+ "count": 661,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 158
+  "responded": 160
  },
  "jobs": [
+  {
+   "company": "Ubisoft",
+   "logo": "logos/ubisoft.com.png",
+   "title": "Security Specialist - Applications & Platforms",
+   "location": "Montreal, QC, Canada",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000167509077",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-16",
+   "category": "Security"
+  },
   {
    "company": "Ubisoft",
    "logo": "logos/ubisoft.com.png",
@@ -16,6 +26,25 @@
    "first_seen": "2026-12-16",
    "posted": "2026-12-16",
    "category": "Other"
+  },
+  {
+   "company": "Superhuman",
+   "logo": "logos/superhuman.com.png",
+   "title": "Machine Learning Research Intern",
+   "location": "Hub - Toronto",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-16",
+   "category": "AI/ML"
+  },
+  {
+   "company": "Scotiabank",
+   "logo": "logos/scotiabank.com.png",
+   "title": "Network Security Engineer",
+   "location": "Toronto, ON, CA, M1K5L1",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Network-Security-Engineer-ON-M1K5L1/609032117/",
+   "first_seen": "2026-12-16",
+   "category": "Security"
   },
   {
    "company": "Roblox",
@@ -28,10 +57,30 @@
    "category": "Security"
   },
   {
-   "company": "GitHub",
-   "title": "Software Engineer I - Managed Identity",
-   "location": "Remote - USA",
-   "url": "https://www.github.careers/careers-home/jobs/9615",
+   "company": "Microsoft",
+   "logo": "logos/microsoft.com.png",
+   "title": "Software Engineer Security",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-16",
+   "category": "Security"
+  },
+  {
+   "company": "Kinaxis",
+   "logo": "logos/kinaxis.com.png",
+   "title": "Algorithm Developer –Supply Chain Production Scheduling",
+   "location": "CA-Remote, Canada; US-Remote",
+   "url": "https://careers-kinaxis.icims.com/jobs/34696/algorithm-developer-%e2%80%93supply-chain-production-scheduling/job",
+   "first_seen": "2026-12-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Apple",
+   "logo": "logos/apple.com.png",
+   "title": "Software Developer in Test (SDET)",
+   "location": "Montreal, Canada",
+   "url": "https://jobs.apple.com/en-ca/details/200699590/software-developer-in-test-sdet?team=SFTWR",
    "first_seen": "2026-12-16",
    "posted": "2026-12-16",
    "category": "SDE"
@@ -45,6 +94,36 @@
    "first_seen": "2026-12-16",
    "posted": "2026-12-16",
    "category": "AI/ML"
+  },
+  {
+   "company": "Apple",
+   "logo": "logos/apple.com.png",
+   "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.apple.com/en-us/details/200696147-3956",
+   "first_seen": "2026-11-22",
+   "posted": "2026-12-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer",
+   "location": "Ottawa, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
+   "first_seen": "2026-10-21",
+   "posted": "2026-12-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer",
+   "location": "Ottawa, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019426",
+   "first_seen": "2026-10-07",
+   "posted": "2026-12-16",
+   "category": "SDE"
   },
   {
    "company": "Vermeer",
@@ -64,6 +143,25 @@
    "first_seen": "2026-12-16",
    "posted": "2026-12-15",
    "category": "Security"
+  },
+  {
+   "company": "Tandem Diabetes Care",
+   "logo": "logos/tandemdiabetes.com.png",
+   "title": "Embedded Software Engineer I",
+   "location": "California, USA",
+   "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/en-US/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-15",
+   "category": "SDE"
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer - Ground Network Systems - Starlink",
+   "location": "Redmond, WA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-15",
+   "category": "SDE"
   },
   {
    "company": "ShyftLabs",
@@ -202,6 +300,15 @@
    "category": "SDE"
   },
   {
+   "company": "GitHub",
+   "title": "Software Engineer I - Managed Identity",
+   "location": "Remote - USA",
+   "url": "https://www.github.careers/careers-home/jobs/9615",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-15",
+   "category": "SDE"
+  },
+  {
    "company": "General Dynamics Mission Systems Canada",
    "logo": "logos/gdmissionsystems.com.png",
    "title": "Human Factors Engineering Analyst",
@@ -277,24 +384,6 @@
    "url": "https://jobs.jobvite.com/nutanix/job/oG54Afw9",
    "first_seen": "2026-12-15",
    "category": "AI/ML"
-  },
-  {
-   "company": "Meow",
-   "title": "Software Engineer",
-   "location": "New York City, NY",
-   "url": "https://jobs.ashbyhq.com/meow/09ed72a6-32f0-4215-bd13-c23ac18c87e1",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "Lazarus",
-   "title": "Forward Deployed Software Engineer",
-   "location": "USA",
-   "url": "https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
   },
   {
    "company": "Gaiia",
@@ -409,9 +498,19 @@
   {
    "company": "Royal Bank of Canada",
    "logo": "logos/rbc.com.png",
-   "title": "2027 Wealth Management - Summer Technology/Developer - 4-16 months",
+   "title": "2027 Summer Student Opportunities Technology & Operations - Software Developer - 8-12 Months",
+   "location": "Toronto, Canada +3",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1",
+   "first_seen": "2026-12-16",
+   "posted": "2026-12-14",
+   "category": "SDE"
+  },
+  {
+   "company": "Royal Bank of Canada",
+   "logo": "logos/rbc.com.png",
+   "title": "2027 Summer Student Opportunities RBC Borealis - Software Developer - 4-8 Months",
    "location": "Toronto, Canada",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2",
    "first_seen": "2026-12-16",
    "posted": "2026-12-14",
    "category": "SDE"
@@ -455,16 +554,6 @@
    "first_seen": "2026-12-15",
    "posted": "2026-12-14",
    "category": "Security"
-  },
-  {
-   "company": "Royal Bank of Canada",
-   "logo": "logos/rbc.com.png",
-   "title": "2027 Summer Capital Markets QTS - Software Developer - Montreal - 4 Months",
-   "location": "Montréal, Canada",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-14",
-   "category": "SDE"
   },
   {
    "company": "Royal Bank of Canada",
@@ -519,6 +608,24 @@
    "title": "Software Engineer",
    "location": "Austin, TX",
    "url": "https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-14",
+   "category": "SDE"
+  },
+  {
+   "company": "Meow",
+   "title": "Software Engineer",
+   "location": "New York City, NY",
+   "url": "https://jobs.ashbyhq.com/meow/09ed72a6-32f0-4215-bd13-c23ac18c87e1",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-14",
+   "category": "SDE"
+  },
+  {
+   "company": "Lazarus",
+   "title": "Forward Deployed Software Engineer",
+   "location": "USA",
+   "url": "https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007",
    "first_seen": "2026-12-15",
    "posted": "2026-12-14",
    "category": "SDE"
@@ -709,34 +816,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Roblox",
-   "logo": "logos/roblox.com.png",
-   "title": "Software Engineer - Identity and Access Management",
-   "location": "San Mateo, CA",
-   "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
-   "first_seen": "2026-12-12",
-   "posted": "2026-12-12",
-   "category": "SDE"
-  },
-  {
-   "company": "AlayaCare",
-   "title": "Stage - Développeur- se fullstack - Python - Été 2027",
-   "location": "Montréal, Canada",
-   "url": "https://alayacare.com/fr-ca/offres-demploi?gh_jid=8982662002",
-   "first_seen": "2026-12-12",
-   "posted": "2026-12-12",
-   "category": "Other"
-  },
-  {
-   "company": "AlayaCare",
-   "title": "Intern - Fullstack Developer - Python - Summer 2027",
-   "location": "Montréal, Canada",
-   "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
-   "first_seen": "2026-12-12",
-   "posted": "2026-12-12",
-   "category": "SDE"
-  },
-  {
    "company": "Avanade",
    "title": "Data Engineer New Grad",
    "location": "Toronto, ON, Canada",
@@ -828,6 +907,16 @@
    "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
    "location": "Mountain View, CA",
    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+   "first_seen": "2026-12-12",
+   "posted": "2026-12-11",
+   "category": "SDE"
+  },
+  {
+   "company": "Roblox",
+   "logo": "logos/roblox.com.png",
+   "title": "Software Engineer - Identity and Access Management",
+   "location": "San Mateo, CA",
+   "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
    "first_seen": "2026-12-12",
    "posted": "2026-12-11",
    "category": "SDE"
@@ -963,11 +1052,20 @@
    "category": "SDE"
   },
   {
-   "company": "Gauntlet",
-   "title": "Quant Developer - Early Career",
-   "location": "Remote - New York City, NY +2",
-   "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344",
-   "first_seen": "2026-12-11",
+   "company": "AlayaCare",
+   "title": "Stage - Développeur- se fullstack - Python - Été 2027",
+   "location": "Montréal, Canada",
+   "url": "https://alayacare.com/fr-ca/offres-demploi?gh_jid=8982662002",
+   "first_seen": "2026-12-12",
+   "posted": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "company": "AlayaCare",
+   "title": "Intern - Fullstack Developer - Python - Summer 2027",
+   "location": "Montréal, Canada",
+   "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
+   "first_seen": "2026-12-12",
    "posted": "2026-12-11",
    "category": "SDE"
   },
@@ -1074,6 +1172,15 @@
    "category": "SDE"
   },
   {
+   "company": "Gauntlet",
+   "title": "Quant Developer - Early Career",
+   "location": "Remote - New York City, NY +2",
+   "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344",
+   "first_seen": "2026-12-11",
+   "posted": "2026-12-10",
+   "category": "SDE"
+  },
+  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Applied Scientist, Private Brands Discovery",
@@ -1090,15 +1197,6 @@
    "location": "Seattle, WA; North Reading, MA; Westborough, MA",
    "url": "https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
    "first_seen": "2026-12-11",
-   "posted": "2026-12-10",
-   "category": "SDE"
-  },
-  {
-   "company": "nCino",
-   "title": "Associate Software Engineer - AWS Platform",
-   "location": "North Carolina, USA",
-   "url": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009",
-   "first_seen": "2026-12-10",
    "posted": "2026-12-10",
    "category": "SDE"
   },
@@ -1159,23 +1257,13 @@
    "category": "SDE"
   },
   {
-   "company": "Bitdeer",
-   "title": "AI & Cloud Infra Software Engineer - Fresh Grad",
-   "location": "Austin, TX +2",
-   "url": "https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad",
-   "first_seen": "2026-11-18",
-   "posted": "2026-12-10",
-   "category": "SDE"
-  },
-  {
-   "company": "Ubisoft",
-   "logo": "logos/ubisoft.com.png",
-   "title": "Security Specialist",
-   "location": "Montreal, QC, Canada",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000166264200",
+   "company": "nCino",
+   "title": "Associate Software Engineer - AWS Platform",
+   "location": "North Carolina, USA",
+   "url": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009",
    "first_seen": "2026-12-10",
    "posted": "2026-12-09",
-   "category": "Security"
+   "category": "SDE"
   },
   {
    "company": "Ubisoft",
@@ -1211,7 +1299,7 @@
    "company": "TD Bank",
    "title": "Associate Software Engineer",
    "location": "Toronto, Canada",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522710",
+   "url": "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522720",
    "first_seen": "2026-12-10",
    "posted": "2026-12-09",
    "category": "SDE"
@@ -1220,7 +1308,7 @@
    "company": "TD Bank",
    "title": "Associate Software Engineer",
    "location": "Toronto, Canada",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522720",
+   "url": "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522710",
    "first_seen": "2026-12-10",
    "posted": "2026-12-09",
    "category": "SDE"
@@ -1442,20 +1530,20 @@
    "category": "SDE"
   },
   {
-   "company": "Xfinity",
-   "title": "Software Engineer 1",
-   "location": "New York City, NY",
-   "url": "https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162",
-   "first_seen": "2026-12-06",
-   "posted": "2026-12-09",
-   "category": "SDE"
-  },
-  {
    "company": "Base Power Company",
    "title": "Software Engineer - Backend",
    "location": "Austin, TX",
    "url": "https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410",
    "first_seen": "2026-11-26",
+   "posted": "2026-12-09",
+   "category": "SDE"
+  },
+  {
+   "company": "Bitdeer",
+   "title": "AI & Cloud Infra Software Engineer - Fresh Grad",
+   "location": "Austin, TX +2",
+   "url": "https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad",
+   "first_seen": "2026-11-18",
    "posted": "2026-12-09",
    "category": "SDE"
   },
@@ -1559,8 +1647,8 @@
    "company": "PayPal",
    "logo": "logos/paypal.com.png",
    "title": "Software Engineer - Android",
-   "location": "Austin, TX +1",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139259",
+   "location": "New York City, NY +1",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266",
    "first_seen": "2026-12-09",
    "posted": "2026-12-07",
    "category": "SDE"
@@ -1569,21 +1657,11 @@
    "company": "PayPal",
    "logo": "logos/paypal.com.png",
    "title": "Software Engineer",
-   "location": "San Jose, CA",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0139260",
+   "location": "New York City, NY +1",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1",
    "first_seen": "2026-12-09",
    "posted": "2026-12-07",
    "category": "SDE"
-  },
-  {
-   "company": "BlackBerry",
-   "logo": "logos/blackberry.com.png",
-   "title": "QNX Cybersecurity Analyst",
-   "location": "Ottawa, Ontario",
-   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-07",
-   "category": "Security"
   },
   {
    "company": "Astera Labs",
@@ -1712,12 +1790,21 @@
    "category": "SDE"
   },
   {
+   "company": "dcbel Inc",
+   "logo": "logos/dcbel.energy.png",
+   "title": "Embedded Firmware Developer",
+   "location": "Montréal, Quebec",
+   "url": "https://dcbel.bamboohr.com/careers/239",
+   "first_seen": "2026-12-05",
+   "category": "SDE"
+  },
+  {
    "company": "Upwind",
    "title": "Backend Engineer",
    "location": "Remote - USA",
    "url": "https://www.upwind.io/careers/backend-engineer-11-677",
    "first_seen": "2026-12-15",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "category": "SDE"
   },
   {
@@ -1727,7 +1814,7 @@
    "location": "Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
    "first_seen": "2026-12-08",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "category": "SDE"
   },
   {
@@ -1736,16 +1823,7 @@
    "location": "Edmonton, Canada",
    "url": "https://willowglensystems.applytojob.com/apply/JuOWlJZayo/Associate-Software-Developer",
    "first_seen": "2026-12-06",
-   "posted": "2026-12-05",
-   "category": "SDE"
-  },
-  {
-   "company": "dcbel Inc",
-   "logo": "logos/dcbel.energy.png",
-   "title": "Embedded Firmware Developer",
-   "location": "Montréal, Quebec",
-   "url": "https://dcbel.bamboohr.com/careers/239",
-   "first_seen": "2026-12-05",
+   "posted": "2026-12-04",
    "category": "SDE"
   },
   {
@@ -1763,15 +1841,6 @@
    "title": "Software Engineer AV HIL Platform and Services - Early Career",
    "location": "Sunnyvale, CA",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
-   "first_seen": "2026-12-06",
-   "posted": "2026-12-04",
-   "category": "SDE"
-  },
-  {
-   "company": "Applied Medical",
-   "title": "Software Test Engineer I",
-   "location": "Mississauga, Canada",
-   "url": "https://engineering-appliedmedical.icims.com/jobs/16877/job",
    "first_seen": "2026-12-06",
    "posted": "2026-12-04",
    "category": "SDE"
@@ -1816,16 +1885,6 @@
    "category": "SDE"
   },
   {
-   "company": "Coinbase",
-   "logo": "logos/coinbase.com.png",
-   "title": "Software Engineer",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
-   "first_seen": "2026-12-05",
-   "posted": "2026-12-04",
-   "category": "SDE"
-  },
-  {
    "company": "Applied Materials",
    "logo": "logos/appliedmaterials.com.png",
    "title": "Software Engineer New Grad - BS/MS Degree",
@@ -1841,6 +1900,16 @@
    "title": "Software Development Engineer, AWS Neuron Graph Compiler",
    "location": "Cupertino, CA",
    "url": "https://go.vansh.nyc/1SG",
+   "first_seen": "2026-12-05",
+   "posted": "2026-12-04",
+   "category": "SDE"
+  },
+  {
+   "company": "Amazon",
+   "logo": "logos/amazon.com.png",
+   "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+   "location": "Cupertino, CA",
+   "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
    "first_seen": "2026-12-05",
    "posted": "2026-12-04",
    "category": "SDE"
@@ -1912,6 +1981,25 @@
    "location": "Santa Clara, CA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999",
    "first_seen": "2026-12-06",
+   "posted": "2026-12-03",
+   "category": "SDE"
+  },
+  {
+   "company": "Applied Medical",
+   "title": "Software Test Engineer I",
+   "location": "Mississauga, Canada",
+   "url": "https://engineering-appliedmedical.icims.com/jobs/16877/job",
+   "first_seen": "2026-12-06",
+   "posted": "2026-12-03",
+   "category": "SDE"
+  },
+  {
+   "company": "Coinbase",
+   "logo": "logos/coinbase.com.png",
+   "title": "Software Engineer",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
+   "first_seen": "2026-12-05",
    "posted": "2026-12-03",
    "category": "SDE"
   },
@@ -2175,15 +2263,6 @@
    "category": "SDE"
   },
   {
-   "company": "Coco Robotics",
-   "title": "System Software Engineer",
-   "location": "San Francisco, CA +1",
-   "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
    "company": "ByteDance",
    "logo": "logos/bytedance.com.png",
    "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
@@ -2254,6 +2333,15 @@
    "title": "Software Engineer 1 Mobile Developer - Native iOS",
    "location": "Toronto, ON, Canada",
    "url": "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704",
+   "first_seen": "2026-12-02",
+   "posted": "2026-12-01",
+   "category": "SDE"
+  },
+  {
+   "company": "Coco Robotics",
+   "title": "System Software Engineer",
+   "location": "San Francisco, CA +1",
+   "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
    "first_seen": "2026-12-02",
    "posted": "2026-12-01",
    "category": "SDE"
@@ -2453,6 +2541,16 @@
    "category": "Security"
   },
   {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-11-29",
+   "category": "SDE"
+  },
+  {
    "company": "Rivet Industries",
    "title": "Software Engineer New Grad - XR Team",
    "location": "Bellevue, WA",
@@ -2572,15 +2670,6 @@
    "category": "SDE"
   },
   {
-   "company": "Nutanix",
-   "logo": "logos/nutanix.com.png",
-   "title": "Technical Marketing Engineer",
-   "location": "Vancouver, British Columbia",
-   "url": "https://jobs.jobvite.com/nutanix/job/oEk9Bfws",
-   "first_seen": "2026-11-26",
-   "category": "SDE"
-  },
-  {
    "company": "Google",
    "logo": "logos/google.com.png",
    "title": "Software Developer, Google Workspace, Web and Back-End Developer",
@@ -2677,15 +2766,6 @@
    "title": "Associate Software Engineer",
    "location": "King of Prussia, PA; Austin, TX; Scottsdale, AZ; NYC",
    "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-   "first_seen": "2026-11-26",
-   "posted": "2026-11-25",
-   "category": "SDE"
-  },
-  {
-   "company": "Sonos",
-   "title": "Junior Software Development Engineer - Web",
-   "location": "Boston, MA; Seattle, WA",
-   "url": "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912",
    "first_seen": "2026-11-26",
    "posted": "2026-11-25",
    "category": "SDE"
@@ -2811,15 +2891,6 @@
    "category": "SDE"
   },
   {
-   "company": "Swarm Aero",
-   "title": "Software Engineer - Real-Time Systems - Early Career",
-   "location": "San Francisco, CA",
-   "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e",
-   "first_seen": "2026-10-27",
-   "posted": "2026-11-25",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "Software Engineer - DL Kernel Libraries - New College Grad 2027",
@@ -2860,15 +2931,6 @@
    "category": "SDE"
   },
   {
-   "company": "webAI",
-   "title": "Jr Software Developer",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
    "company": "Serko",
    "title": "Software Engineer 1",
    "location": "Seattle, WA +2",
@@ -2883,16 +2945,6 @@
    "title": "Software Engineer - Data Protection",
    "location": "Palo Alto, CA",
    "url": "https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
-   "company": "Roblox",
-   "logo": "logos/roblox.com.png",
-   "title": "Software Engineer - Data Tooling",
-   "location": "San Mateo, CA",
-   "url": "https://careers.roblox.com/jobs/8395051?gh_jid=8395051",
    "first_seen": "2026-11-25",
    "posted": "2026-11-24",
    "category": "SDE"
@@ -3004,6 +3056,15 @@
    "category": "SDE"
   },
   {
+   "company": "Swarm Aero",
+   "title": "Software Engineer - Real-Time Systems - Early Career",
+   "location": "San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e",
+   "first_seen": "2026-10-27",
+   "posted": "2026-11-24",
+   "category": "SDE"
+  },
+  {
    "company": "Valsoft Corporation",
    "logo": "logos/valsoftcorp.com.png",
    "title": "Directeur·rice des produits et de l'ingénierie | Head of Product and Engineering",
@@ -3030,6 +3091,25 @@
    "location": "Cupertino, CA; New York, NY; Seattle, WA",
    "url": "https://go.vansh.nyc/1Kc",
    "first_seen": "2026-11-26",
+   "posted": "2026-11-23",
+   "category": "SDE"
+  },
+  {
+   "company": "webAI",
+   "title": "Jr Software Developer",
+   "location": "Austin, TX",
+   "url": "https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df",
+   "first_seen": "2026-11-25",
+   "posted": "2026-11-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Roblox",
+   "logo": "logos/roblox.com.png",
+   "title": "Software Engineer - Data Tooling",
+   "location": "San Mateo, CA",
+   "url": "https://careers.roblox.com/jobs/8395051?gh_jid=8395051",
+   "first_seen": "2026-11-25",
    "posted": "2026-11-23",
    "category": "SDE"
   },
@@ -3068,16 +3148,6 @@
    "first_seen": "2026-11-23",
    "posted": "2026-11-23",
    "category": "Other"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
-   "first_seen": "2026-10-21",
-   "posted": "2026-11-23",
-   "category": "SDE"
   },
   {
    "company": "Sierra",
@@ -3137,24 +3207,6 @@
    "category": "SDE"
   },
   {
-   "company": "Peripheral",
-   "title": "I Software Engineering Intern - Viewer - May 2027",
-   "location": "Toronto, Canada",
-   "url": "https://app.dover.io/apply/job/1ef74a94-ed4a-44b8-a08a-cc662066cf0c/",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-21",
-   "category": "SDE"
-  },
-  {
-   "company": "Peripheral",
-   "title": "I Software Engineer Intern - Infrastructure - May 2027",
-   "location": "Toronto, Canada",
-   "url": "https://app.dover.io/apply/job/4f4baf30-f659-4172-881e-4497b3808ad0/",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-21",
-   "category": "SDE"
-  },
-  {
    "company": "Qualcomm",
    "title": "#Software Engineer",
    "location": "Santa Clara, CA",
@@ -3200,6 +3252,15 @@
    "location": "Ottawa, Canada",
    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
    "first_seen": "2026-11-22",
+   "posted": "2026-11-20",
+   "category": "SDE"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Software Development Engineer",
+   "location": "Santa Clara, CA",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+   "first_seen": "2026-11-21",
    "posted": "2026-11-20",
    "category": "SDE"
   },
@@ -3281,10 +3342,19 @@
    "category": "SDE"
   },
   {
-   "company": "Plexxis",
-   "title": "Jr. Software Developer - Vancouver Island residents ONLY",
-   "location": "Victoria, Canada",
-   "url": "https://plexxis-software.breezy.hr/p/4559d5da0c6f-jr-software-developer-vancouver-island-residents-only",
+   "company": "Peripheral",
+   "title": "I Software Engineering Intern - Viewer - May 2027",
+   "location": "Toronto, Canada",
+   "url": "https://app.dover.io/apply/job/1ef74a94-ed4a-44b8-a08a-cc662066cf0c/",
+   "first_seen": "2026-11-20",
+   "posted": "2026-11-20",
+   "category": "SDE"
+  },
+  {
+   "company": "Peripheral",
+   "title": "I Software Engineer Intern - Infrastructure - May 2027",
+   "location": "Toronto, Canada",
+   "url": "https://app.dover.io/apply/job/4f4baf30-f659-4172-881e-4497b3808ad0/",
    "first_seen": "2026-11-20",
    "posted": "2026-11-20",
    "category": "SDE"
@@ -3346,6 +3416,15 @@
    "category": "SDE"
   },
   {
+   "company": "Plexxis",
+   "title": "Jr. Software Developer - Vancouver Island residents ONLY",
+   "location": "Victoria, Canada",
+   "url": "https://plexxis-software.breezy.hr/p/4559d5da0c6f-jr-software-developer-vancouver-island-residents-only",
+   "first_seen": "2026-11-20",
+   "posted": "2026-11-19",
+   "category": "SDE"
+  },
+  {
    "company": "SpaceX",
    "title": "Software Engineer, Alerts",
    "location": "Redmond, WA",
@@ -3359,16 +3438,6 @@
    "title": "Backend Software Engineer, GNC",
    "location": "Redmond, WA",
    "url": "https://go.vansh.nyc/1D4",
-   "first_seen": "2026-11-19",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Roblox",
-   "logo": "logos/roblox.com.png",
-   "title": "Summer 2027 Canada Software Engineer Intern - Engine",
-   "location": "Vancouver, Canada",
-   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
    "first_seen": "2026-11-19",
    "posted": "2026-11-19",
    "category": "SDE"
@@ -3439,51 +3508,6 @@
    "location": "Austin, TX",
    "url": "https://go.vansh.nyc/1D3",
    "first_seen": "2026-11-19",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Xperteez Technology",
-   "title": "Software Engineer - New Grad - Remote - Full-time",
-   "location": "USA",
-   "url": "https://app.dover.io/apply/job/83c0b1f0-eee8-4436-9258-3aa58f59f963/",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Xperteez Technology",
-   "title": "Software Engineer - Data Platforms - Remote",
-   "location": "USA",
-   "url": "https://app.dover.io/apply/job/dd167a36-3446-492a-8bd3-4bed3fbd21f0/",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Superbar",
-   "title": "AI Software Engineer - Entry Level - but Mighty Powerful",
-   "location": "Ontario, Canada",
-   "url": "https://app.dover.io/apply/job/40bc7c6d-85f2-436b-84fa-c5528bda24a1/",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Peripheral",
-   "title": "I Embedded Systems Engineering Intern - Capture Systems - May 2027",
-   "location": "Toronto, Canada",
-   "url": "https://app.dover.io/apply/job/7682c7e9-33ad-4975-8c29-a21e0cb62693/",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "CoreIntel",
-   "title": "Software Engineer - New Grad",
-   "location": "New York City, NY",
-   "url": "https://app.dover.io/apply/job/2d471cb2-d4d8-4e46-8dc8-95be2dcfbb6d/",
-   "first_seen": "2026-11-18",
    "posted": "2026-11-19",
    "category": "SDE"
   },
@@ -3588,11 +3612,39 @@
    "category": "SDE"
   },
   {
+   "company": "Roblox",
+   "logo": "logos/roblox.com.png",
+   "title": "Summer 2027 Canada Software Engineer Intern - Engine",
+   "location": "Vancouver, Canada",
+   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "first_seen": "2026-11-19",
+   "posted": "2026-11-18",
+   "category": "SDE"
+  },
+  {
    "company": "HUB International",
    "title": "Software Developer",
    "location": "Toronto, Canada +3",
    "url": "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1",
    "first_seen": "2026-11-19",
+   "posted": "2026-11-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Xperteez Technology",
+   "title": "Software Engineer - New Grad - Remote - Full-time",
+   "location": "USA",
+   "url": "https://app.dover.io/apply/job/83c0b1f0-eee8-4436-9258-3aa58f59f963/",
+   "first_seen": "2026-11-18",
+   "posted": "2026-11-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Xperteez Technology",
+   "title": "Software Engineer - Data Platforms - Remote",
+   "location": "USA",
+   "url": "https://app.dover.io/apply/job/dd167a36-3446-492a-8bd3-4bed3fbd21f0/",
+   "first_seen": "2026-11-18",
    "posted": "2026-11-18",
    "category": "SDE"
   },
@@ -3607,11 +3659,19 @@
    "category": "SDE"
   },
   {
-   "company": "Roblox",
-   "logo": "logos/roblox.com.png",
-   "title": "Software Engineer - Communication Safety",
-   "location": "San Mateo, CA",
-   "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
+   "company": "Superbar",
+   "title": "AI Software Engineer - Entry Level - but Mighty Powerful",
+   "location": "Ontario, Canada",
+   "url": "https://app.dover.io/apply/job/40bc7c6d-85f2-436b-84fa-c5528bda24a1/",
+   "first_seen": "2026-11-18",
+   "posted": "2026-11-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Peripheral",
+   "title": "I Embedded Systems Engineering Intern - Capture Systems - May 2027",
+   "location": "Toronto, Canada",
+   "url": "https://app.dover.io/apply/job/7682c7e9-33ad-4975-8c29-a21e0cb62693/",
    "first_seen": "2026-11-18",
    "posted": "2026-11-18",
    "category": "SDE"
@@ -3655,6 +3715,15 @@
    "category": "SDE"
   },
   {
+   "company": "CoreIntel",
+   "title": "Software Engineer - New Grad",
+   "location": "New York City, NY",
+   "url": "https://app.dover.io/apply/job/2d471cb2-d4d8-4e46-8dc8-95be2dcfbb6d/",
+   "first_seen": "2026-11-18",
+   "posted": "2026-11-18",
+   "category": "SDE"
+  },
+  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Software Development Engineer - Robotics",
@@ -3685,34 +3754,6 @@
    "category": "SDE"
   },
   {
-   "company": "Amazon",
-   "logo": "logos/amazon.com.png",
-   "title": "Software Development Engineer - Test - Amazon Fuse and MBD",
-   "location": "Seattle, WA",
-   "url": "https://www.amazon.jobs/jobs/10608536/apply",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-17",
-   "category": "SDE"
-  },
-  {
-   "company": "Verkada",
-   "title": "Backend Engineer - Connectivity",
-   "location": "San Mateo, CA",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-17",
-   "category": "SDE"
-  },
-  {
-   "company": "Starbridge",
-   "title": "Software Engineer - Federal",
-   "location": "New York City, NY",
-   "url": "https://jobs.ashbyhq.com/starbridge/7a86e5d3-0871-4a1f-a65d-bfadb7be3b4d",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-17",
-   "category": "SDE"
-  },
-  {
    "company": "Sony Pictures Imageworks",
    "logo": "logos/imageworks.com.png",
    "title": "Infrastructure - Développeur(euse) de logiciel/ Infrastructure - Associate Software Developer ",
@@ -3728,6 +3769,16 @@
    "title": "Associate Software Engineer",
    "location": "Vancouver, British Columbia, Canada",
    "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207482003",
+   "first_seen": "2026-11-18",
+   "posted": "2026-11-17",
+   "category": "SDE"
+  },
+  {
+   "company": "Roblox",
+   "logo": "logos/roblox.com.png",
+   "title": "Software Engineer - Communication Safety",
+   "location": "San Mateo, CA",
+   "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
    "first_seen": "2026-11-18",
    "posted": "2026-11-17",
    "category": "SDE"
@@ -3818,6 +3869,34 @@
    "category": "Research"
   },
   {
+   "company": "Amazon",
+   "logo": "logos/amazon.com.png",
+   "title": "Software Development Engineer - Test - Amazon Fuse and MBD",
+   "location": "Seattle, WA",
+   "url": "https://www.amazon.jobs/jobs/10608536/apply",
+   "first_seen": "2026-11-20",
+   "posted": "2026-11-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Verkada",
+   "title": "Backend Engineer - Connectivity",
+   "location": "San Mateo, CA",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007",
+   "first_seen": "2026-11-18",
+   "posted": "2026-11-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Starbridge",
+   "title": "Software Engineer - Federal",
+   "location": "New York City, NY",
+   "url": "https://jobs.ashbyhq.com/starbridge/7a86e5d3-0871-4a1f-a65d-bfadb7be3b4d",
+   "first_seen": "2026-11-18",
+   "posted": "2026-11-16",
+   "category": "SDE"
+  },
+  {
    "company": "Fidelity International",
    "title": "Software Developer",
    "location": "Toronto, Canada",
@@ -3873,6 +3952,16 @@
    "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
    "first_seen": "2026-10-21",
    "posted": "2026-11-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Android, Level 4 Bitmoji",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
+   "first_seen": "2026-10-06",
+   "posted": "2026-11-15",
    "category": "SDE"
   },
   {
@@ -4121,16 +4210,6 @@
    "url": "https://jobs.smartrecruiters.com/ampleinsightinc/744000158856369",
    "first_seen": "2026-10-31",
    "posted": "2026-10-31",
-   "category": "SDE"
-  },
-  {
-   "company": "Maya HTT",
-   "logo": "logos/mayahtt.com.jpg",
-   "title": "AI solutions developer",
-   "location": "Montreal, QC, Canada",
-   "url": "https://jobs.ashbyhq.com/maya-htt/8b8a7250-7015-4b8f-b3e3-509a31a55a9d",
-   "first_seen": "2026-10-30",
-   "posted": "2026-10-30",
    "category": "SDE"
   },
   {
@@ -5710,16 +5789,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-04-27",
    "category": "AI/ML"
-  },
-  {
-   "company": "Waabi",
-   "logo": "logos/waabi.ai.jpg",
-   "title": "Research Engineer, Sensor Signal Processing",
-   "location": "Toronto, ON",
-   "url": "https://jobs.lever.co/waabi/4a22f57b-cd17-4533-a22b-e927acef834e",
-   "first_seen": "2026-09-11",
-   "posted": "2026-04-25",
-   "category": "Research"
   },
   {
    "company": "Anthropic",
