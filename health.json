@@ -8,14 +8,16 @@
   "last_ok": "2026-12-17"
  },
  "AMD": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "<urlopen error timed out>",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-17",
+  "reported_fail": true
  },
  "AMD (Security)": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "<urlopen error timed out>",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-17",
+  "reported_fail": true
  },
  "Absolute Security": {
   "fail_runs": 0,
@@ -62,9 +64,10 @@
   "last_ok": "2026-12-17"
  },
  "Arctic Wolf": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-17",
+  "reported_fail": true
  },
  "Asana": {
   "fail_runs": 0,
@@ -72,7 +75,7 @@
  },
  "Autodesk": {
   "empty_since": "2026-11-05",
-  "fail_runs": 2,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-17",
   "reported_empty": true
@@ -82,7 +85,7 @@
   "last_ok": "2026-12-17"
  },
  "BMO": {
-  "fail_runs": 6,
+  "fail_runs": 7,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-16",
   "reported_fail": true
@@ -93,26 +96,23 @@
   "last_ok": "2026-12-17"
  },
  "BlackBerry": {
-  "fail_runs": 11,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-12",
-  "reported_fail": true
+  "last_ok": "2026-12-17"
  },
  "BlackBerry (Security)": {
-  "fail_runs": 5,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-16",
-  "reported_fail": true
+  "last_ok": "2026-12-17"
  },
  "Borealis AI (RBC)": {
   "fail_runs": 0,
   "last_ok": "2026-12-17"
  },
  "CIBC": {
-  "fail_runs": 6,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-16",
-  "reported_fail": true
+  "last_ok": "2026-12-17"
  },
  "Calico": {
   "fail_runs": 0,
@@ -144,16 +144,14 @@
   "last_ok": "2026-12-17"
  },
  "Ciena": {
-  "fail_runs": 9,
+  "fail_runs": 10,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-13",
   "reported_fail": true
  },
  "Cisco": {
-  "empty_since": "2026-12-04",
   "fail_runs": 0,
-  "last_ok": "2026-12-17",
-  "reported_empty": true
+  "last_ok": "2026-12-17"
  },
  "Cisco (Security)": {
   "fail_runs": 0,
@@ -186,7 +184,7 @@
   "last_ok": "2026-12-17"
  },
  "Cursor": {
-  "fail_runs": 35,
+  "fail_runs": 36,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
@@ -358,7 +356,7 @@
   "reported_empty": true
  },
  "Interac": {
-  "fail_runs": 34,
+  "fail_runs": 35,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-01",
   "reported_fail": true
@@ -372,9 +370,10 @@
   "last_ok": "2026-12-17"
  },
  "Kinaxis": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 504: Gateway Time-out",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-17",
+  "reported_fail": true
  },
  "Kraken Robotics": {
   "fail_runs": 0,
@@ -397,7 +396,7 @@
   "last_ok": "2026-12-17"
  },
  "Magical": {
-  "fail_runs": 54,
+  "fail_runs": 55,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-24",
   "reported_fail": true
@@ -407,7 +406,7 @@
   "last_ok": "2026-12-17"
  },
  "Mastercard": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-17"
  },
@@ -424,16 +423,14 @@
   "last_ok": "2026-12-17"
  },
  "Microsoft": {
-  "fail_runs": 3,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-17",
-  "reported_fail": true
+  "last_ok": "2026-12-17"
  },
  "Microsoft (Security)": {
-  "fail_runs": 3,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-17",
-  "reported_fail": true
+  "last_ok": "2026-12-17"
  },
  "Miovision": {
   "fail_runs": 0,
@@ -456,9 +453,10 @@
   "last_ok": "2026-12-17"
  },
  "NVIDIA": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-17",
+  "reported_fail": true
  },
  "Nascent": {
   "fail_runs": 0,
@@ -583,7 +581,7 @@
   "last_ok": "2026-12-17"
  },
  "SAP": {
-  "fail_runs": 207,
+  "fail_runs": 208,
   "last_error": "HTTP Error 404: Not Found",
   "reported_fail": true
  },
@@ -659,13 +657,13 @@
   "last_ok": "2026-12-17"
  },
  "TD": {
-  "fail_runs": 59,
+  "fail_runs": 60,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-22",
   "reported_fail": true
  },
  "TD (Security)": {
-  "fail_runs": 37,
+  "fail_runs": 38,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-29",
   "reported_fail": true
@@ -679,17 +677,16 @@
   "last_ok": "2026-12-17"
  },
  "Thomson Reuters": {
-  "fail_runs": 4,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-16",
-  "reported_fail": true
+  "last_ok": "2026-12-17"
  },
  "Together AI": {
   "fail_runs": 0,
   "last_ok": "2026-12-17"
  },
  "Trend Micro": {
-  "fail_runs": 30,
+  "fail_runs": 31,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-04",
   "reported_fail": true
@@ -783,7 +780,7 @@
   "last_ok": "2026-12-17"
  },
  "xAI": {
-  "fail_runs": 35,
+  "fail_runs": 36,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true

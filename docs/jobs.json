@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17 20:46 UTC",
- "count": 657,
+ "generated_at": "2026-12-17 23:58 UTC",
+ "count": 659,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 158
+  "responded": 164
  },
  "jobs": [
   {
@@ -68,6 +68,16 @@
    "title": "Software Engineer – Early Career",
    "location": "SF; LA; Remote in USA; NYC; Remote in Canada",
    "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+   "first_seen": "2026-12-17",
+   "posted": "2026-12-17",
+   "category": "SDE"
+  },
+  {
+   "company": "Fortinet",
+   "logo": "logos/fortinet.com.png",
+   "title": "Software Developer",
+   "location": "Burnaby, BC, Canada",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25461",
    "first_seen": "2026-12-17",
    "posted": "2026-12-17",
    "category": "SDE"
@@ -137,6 +147,16 @@
    "first_seen": "2026-12-17",
    "posted": "2026-12-17",
    "category": "Security"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer",
+   "location": "Vancouver, British Columbia, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/Software-Developer_2028996",
+   "first_seen": "2026-11-02",
+   "posted": "2026-12-17",
+   "category": "SDE"
   },
   {
    "company": "Quora",
@@ -1814,6 +1834,16 @@
    "first_seen": "2026-12-09",
    "posted": "2026-12-07",
    "category": "SDE"
+  },
+  {
+   "company": "BlackBerry",
+   "logo": "logos/blackberry.com.png",
+   "title": "QNX Cybersecurity Analyst",
+   "location": "Ottawa, Ontario",
+   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-07",
+   "category": "Security"
   },
   {
    "company": "Astera Labs",
@@ -3916,16 +3946,6 @@
    "title": "Software Engineer - Communication Safety",
    "location": "San Mateo, CA",
    "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
-   "first_seen": "2026-11-18",
-   "posted": "2026-11-17",
-   "category": "SDE"
-  },
-  {
-   "company": "Fortinet",
-   "logo": "logos/fortinet.com.png",
-   "title": "Early Careers Software Developer",
-   "location": "Sunnyvale, CA",
-   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983",
    "first_seen": "2026-11-18",
    "posted": "2026-11-17",
    "category": "SDE"
