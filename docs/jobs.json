@@ -1,12 +1,22 @@
 {
- "generated_at": "2026-12-17 09:53 UTC",
- "count": 657,
+ "generated_at": "2026-12-17 16:23 UTC",
+ "count": 646,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 163
+  "responded": 154
  },
  "jobs": [
+  {
+   "company": "TikTok",
+   "logo": "logos/tiktok.com.png",
+   "title": "Research Engineer Graduate - Privacy Innovation Lab",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7720069798315804933",
+   "first_seen": "2026-12-17",
+   "posted": "2026-12-17",
+   "category": "Research"
+  },
   {
    "company": "IBM Canada",
    "logo": "logos/ibm.com.png",
@@ -23,6 +33,15 @@
    "location": "Waterloo, ON, Canada",
    "url": "https://www.google.com/about/careers/applications/jobs/results/135246945294656198-software-developer-primes-web-observability-and-uis",
    "first_seen": "2026-12-17",
+   "category": "SDE"
+  },
+  {
+   "company": "Cyngyn",
+   "title": "Software Engineer - Multiple Teams",
+   "location": "Mountain View, CA",
+   "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+   "first_seen": "2026-12-17",
+   "posted": "2026-12-17",
    "category": "SDE"
   },
   {
@@ -71,6 +90,16 @@
    "first_seen": "2026-12-17",
    "posted": "2026-12-16",
    "category": "SDE"
+  },
+  {
+   "company": "Adobe",
+   "logo": "logos/adobe.com.png",
+   "title": "Research Scientist New Grad",
+   "location": "San Jose, CA",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591",
+   "first_seen": "2026-12-17",
+   "posted": "2026-12-16",
+   "category": "Research"
   },
   {
    "company": "Ubisoft",
@@ -141,15 +170,6 @@
    "category": "Security"
   },
   {
-   "company": "Kinaxis",
-   "logo": "logos/kinaxis.com.png",
-   "title": "Algorithm Developer –Supply Chain Production Scheduling",
-   "location": "CA-Remote, Canada; US-Remote",
-   "url": "https://careers-kinaxis.icims.com/jobs/34696/algorithm-developer-%e2%80%93supply-chain-production-scheduling/job",
-   "first_seen": "2026-12-16",
-   "category": "SDE"
-  },
-  {
    "company": "GitHub",
    "title": "Software Engineer I - Managed Identity",
    "location": "Remote - USA",
@@ -214,6 +234,16 @@
    "location": "USA",
    "url": "https://apply.workable.com/j-mack/j/998B336AFB/",
    "first_seen": "2026-10-23",
+   "posted": "2026-12-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer",
+   "location": "Ottawa, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
+   "first_seen": "2026-10-21",
    "posted": "2026-12-16",
    "category": "SDE"
   },
@@ -453,16 +483,6 @@
    "category": "Security"
   },
   {
-   "company": "Arctic Wolf",
-   "logo": "logos/arcticwolf.com.png",
-   "title": "Software Developer - AI & Security Platform",
-   "location": "Remote, Canada; Waterloo, ON, CAN",
-   "url": "https://arcticwolf.wd1.myworkdayjobs.com/en-US/External/job/Remote-Canada/Software-Developer---AI---Security-Platform_R26_1349",
-   "first_seen": "2026-12-16",
-   "posted": "2026-12-15",
-   "category": "Security"
-  },
-  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Applied Scientist, Ring AI",
@@ -638,25 +658,6 @@
    "location": "New York, NY; Atlanta, GA",
    "url": "https://go.vansh.nyc/20H",
    "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "AMD",
-   "logo": "logos/amd.com.png",
-   "title": "GPU Systems Software Engineer",
-   "location": "MARKHAM, Ontario, Canada",
-   "url": "https://careers.amd.com/careers-home/jobs/97356",
-   "first_seen": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -2156,16 +2157,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
-  },
-  {
    "company": "Tesla",
    "title": "Firmware Software Development Engineer - SI Hardware",
    "location": "Austin, TX",
@@ -2364,16 +2355,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
-  },
-  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -2569,16 +2550,6 @@
    "category": "Security"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-29",
-   "category": "SDE"
-  },
-  {
    "company": "Rivet Industries",
    "title": "Software Engineer New Grad - XR Team",
    "location": "Bellevue, WA",
@@ -2666,6 +2637,15 @@
    "title": "Software Engineer - DevOps",
    "location": "Canada",
    "url": "https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6",
+   "first_seen": "2026-11-26",
+   "posted": "2026-11-26",
+   "category": "SDE"
+  },
+  {
+   "company": "Vestwell",
+   "title": "Associate - Software Engineer",
+   "location": "New York City, NY +3",
+   "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
    "first_seen": "2026-11-26",
    "posted": "2026-11-26",
    "category": "SDE"
@@ -2800,15 +2780,6 @@
    "category": "SDE"
   },
   {
-   "company": "Vestwell",
-   "title": "Associate Software Engineer",
-   "location": "King of Prussia, PA; Austin, TX; Scottsdale, AZ; NYC",
-   "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-   "first_seen": "2026-11-26",
-   "posted": "2026-11-25",
-   "category": "SDE"
-  },
-  {
    "company": "Parallel Web Systems",
    "title": "Software Engineer - Developer Experience",
    "location": "Palo Alto, CA; San Francisco, CA; New York, NY",
@@ -2927,24 +2898,6 @@
    "url": "https://go.vansh.nyc/1Ji",
    "first_seen": "2026-11-25",
    "posted": "2026-11-25",
-   "category": "SDE"
-  },
-  {
-   "company": "AMD",
-   "logo": "logos/amd.com.png",
-   "title": "Software Development Engineer (1 year contract)",
-   "location": "MARKHAM, Ontario, Canada",
-   "url": "https://careers.amd.com/careers-home/jobs/97922",
-   "first_seen": "2026-11-25",
-   "category": "SDE"
-  },
-  {
-   "company": "AMD",
-   "logo": "logos/amd.com.png",
-   "title": "GPU System Software Engineer (AI)",
-   "location": "MARKHAM, Ontario, Canada",
-   "url": "https://careers.amd.com/careers-home/jobs/98337",
-   "first_seen": "2026-11-25",
    "category": "SDE"
   },
   {
@@ -3753,15 +3706,6 @@
    "category": "SDE"
   },
   {
-   "company": "Kinaxis",
-   "logo": "logos/kinaxis.com.png",
-   "title": "AI Solutions Engineer, Professional Services",
-   "location": "US-Remote; CA-Remote | MX-Remote, Canada",
-   "url": "https://careers-kinaxis.icims.com/jobs/35781/ai-solutions-engineer%2c-professional-services/job",
-   "first_seen": "2026-11-18",
-   "category": "SDE"
-  },
-  {
    "company": "General Dynamics Mission Systems Canada",
    "logo": "logos/gdmissionsystems.com.png",
    "title": "Systems Engineer, Change Management ",
@@ -3923,16 +3867,6 @@
    "location": "Vancouver, Canada",
    "url": "https://jobs.apple.com/en-ca/details/200695222/software-engineer-productivity-apps?team=SFTWR",
    "first_seen": "2026-11-17",
-   "posted": "2026-11-16",
-   "category": "SDE"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
    "posted": "2026-11-16",
    "category": "SDE"
   },
@@ -4304,15 +4238,6 @@
    "category": "SDE"
   },
   {
-   "company": "Kinaxis",
-   "logo": "logos/kinaxis.com.png",
-   "title": "Forward Deployed Engineer",
-   "location": "US-Remote; CA-Remote, Canada",
-   "url": "https://careers-kinaxis.icims.com/jobs/35590/forward-deployed-engineer/job",
-   "first_seen": "2026-10-22",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "IT Product Engineer - HRIS",
@@ -4370,15 +4295,6 @@
    "url": "https://jobs.scotiabank.com/job/Toronto-Software-Developer-ON-M5A-3X5/607183517/",
    "first_seen": "2026-10-20",
    "category": "SDE"
-  },
-  {
-   "company": "Kinaxis",
-   "logo": "logos/kinaxis.com.png",
-   "title": "Security Engineer",
-   "location": "CA-Remote, Canada",
-   "url": "https://careers-kinaxis.icims.com/jobs/34670/security-engineer/job",
-   "first_seen": "2026-10-20",
-   "category": "Security"
   },
   {
    "company": "Fortinet",
@@ -4485,15 +4401,6 @@
    "url": "https://ats.rippling.com/nestocloud/jobs/77b7a7a2-d3f4-4f16-a27e-343a7e82b163",
    "first_seen": "2026-10-14",
    "category": "Other"
-  },
-  {
-   "company": "Kinaxis",
-   "logo": "logos/kinaxis.com.png",
-   "title": "Software Architect, Core Engine",
-   "location": "CA-Remote, Canada; US-Remote",
-   "url": "https://careers-kinaxis.icims.com/jobs/34510/software-architect%2c-core-engine/job",
-   "first_seen": "2026-10-14",
-   "category": "SDE"
   },
   {
    "company": "Genetec",
@@ -4892,16 +4799,6 @@
    "first_seen": "2026-09-17",
    "posted": "2026-09-17",
    "category": "Security"
-  },
-  {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "Junior System Integration – Qualification & Verification Engineer",
-   "location": "Ottawa, ON, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000149889730",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-16",
-   "category": "SDE"
   },
   {
    "company": "Fortinet",
