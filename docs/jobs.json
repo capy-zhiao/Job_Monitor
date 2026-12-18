@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18 10:47 UTC",
- "count": 658,
+ "generated_at": "2026-12-18 16:34 UTC",
+ "count": 651,
  "stats": {
   "sources": 180,
   "ats": 27,
@@ -107,15 +107,6 @@
    "title": "AI Infra Engineer New Grad",
    "location": "Palo Alto, CA",
    "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true",
-   "first_seen": "2026-12-18",
-   "posted": "2026-12-17",
-   "category": "SDE"
-  },
-  {
-   "company": "Empower",
-   "title": "Associate Software Engineer",
-   "location": "Remote in USA",
-   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1",
    "first_seen": "2026-12-18",
    "posted": "2026-12-17",
    "category": "SDE"
@@ -996,16 +987,6 @@
    "category": "SDE"
   },
   {
-   "company": "Hewlett Packard Enterprise",
-   "logo": "logos/hpe.com.png",
-   "title": "Electrical Hardware Engineer 1",
-   "location": "Sunnyvale, CA",
-   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966",
-   "first_seen": "2026-12-14",
-   "posted": "2026-12-13",
-   "category": "SDE"
-  },
-  {
    "company": "Deloitte",
    "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
    "location": "H3B, Canada",
@@ -1078,15 +1059,6 @@
    "location": "Menlo Park, CA",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139",
    "first_seen": "2026-12-17",
-   "posted": "2026-12-11",
-   "category": "SDE"
-  },
-  {
-   "company": "Avanade",
-   "title": "Data Engineer New Grad",
-   "location": "Toronto, ON, Canada",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289",
-   "first_seen": "2026-12-16",
    "posted": "2026-12-11",
    "category": "SDE"
   },
@@ -2566,16 +2538,6 @@
    "first_seen": "2026-12-02",
    "posted": "2026-12-01",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
   },
   {
    "company": "Marvell",
@@ -4419,16 +4381,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - AI Agents & Knowledge Graphs",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-agents-knowledge-graphs",
-   "first_seen": "2026-10-23",
-   "posted": "2026-10-23",
-   "category": "AI/ML"
-  },
-  {
    "company": "Asana",
    "logo": "logos/asana.com.png",
    "title": "Software Engineer, AI",
@@ -4566,16 +4518,6 @@
    "first_seen": "2026-10-15",
    "posted": "2026-10-15",
    "category": "Research"
-  },
-  {
-   "company": "Equitable Bank",
-   "logo": "logos/equitablebank.ca.png",
-   "title": "AI Solutions Engineer, Technology Workplace Services",
-   "location": "Toronto",
-   "url": "https://jobs.lever.co/eqbank/a20b80c5-53c4-4c34-b8de-c6d9208994a6",
-   "first_seen": "2026-10-15",
-   "posted": "2026-10-15",
-   "category": "SDE"
   },
   {
    "company": "Genetec",
@@ -4898,16 +4840,6 @@
    "first_seen": "2026-10-20",
    "posted": "2026-09-20",
    "category": "Other"
-  },
-  {
-   "company": "Cerebras",
-   "logo": "logos/cerebras.ai.png",
-   "title": "Supplier Quality Engineer - New Grad",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a",
-   "first_seen": "2026-10-20",
-   "posted": "2026-09-18",
-   "category": "SDE"
   },
   {
    "company": "Nascent",
