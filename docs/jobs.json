@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19 19:24 UTC",
- "count": 646,
+ "generated_at": "2026-12-19 22:31 UTC",
+ "count": 642,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 141
+  "responded": 143
  },
  "jobs": [
   {
@@ -64,6 +64,15 @@
    "url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704",
    "first_seen": "2026-12-19",
    "posted": "2026-12-19",
+   "category": "SDE"
+  },
+  {
+   "company": "IBM Canada",
+   "logo": "logos/ibm.com.png",
+   "title": "Associate Data Engineer – Data Integration – 2027",
+   "location": "Calgary, CA",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148099",
+   "first_seen": "2026-12-19",
    "category": "SDE"
   },
   {
@@ -740,6 +749,16 @@
    "category": "SDE"
   },
   {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer",
+   "location": "Ottawa, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
+   "first_seen": "2026-10-21",
+   "posted": "2026-12-16",
+   "category": "SDE"
+  },
+  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Jr. Software Development Engineer - Sunnyvale - CA - Jr. Developer Program",
@@ -1064,16 +1083,6 @@
    "location": "Vancouver, Canada",
    "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f",
    "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -1989,27 +1998,9 @@
   },
   {
    "company": "NewsBreak",
-   "title": "New Grad: Data Infra Engineer",
-   "location": "Mountain View, CA",
-   "url": "https://go.vansh.nyc/1VA",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-09",
-   "category": "SDE"
-  },
-  {
-   "company": "NewsBreak",
    "title": "Data Infrastructure Engineer New Grad",
    "location": "Mountain View, CA",
    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-09",
-   "category": "SDE"
-  },
-  {
-   "company": "NewsBreak",
-   "title": "Data Infra Engineer New Grad",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
    "first_seen": "2026-12-09",
    "posted": "2026-12-09",
    "category": "SDE"
@@ -2169,6 +2160,16 @@
    "first_seen": "2026-12-09",
    "posted": "2026-12-07",
    "category": "SDE"
+  },
+  {
+   "company": "BlackBerry",
+   "logo": "logos/blackberry.com.png",
+   "title": "QNX Cybersecurity Analyst",
+   "location": "Ottawa, Ontario",
+   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-07",
+   "category": "Security"
   },
   {
    "company": "Astera Labs",
@@ -3771,24 +3772,6 @@
    "category": "SDE"
   },
   {
-   "company": "SpaceX",
-   "title": "Software Engineer, Alerts",
-   "location": "Redmond, WA",
-   "url": "https://go.vansh.nyc/1D5",
-   "first_seen": "2026-11-19",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "SpaceX",
-   "title": "Backend Software Engineer, GNC",
-   "location": "Redmond, WA",
-   "url": "https://go.vansh.nyc/1D4",
-   "first_seen": "2026-11-19",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
    "company": "Roblox",
    "logo": "logos/roblox.com.png",
    "title": "Summer 2027 Canada Software Engineer Intern - Engine",
@@ -3806,16 +3789,6 @@
    "first_seen": "2026-11-19",
    "posted": "2026-11-19",
    "category": "SDE"
-  },
-  {
-   "company": "GlobalFoundries",
-   "logo": "logos/gf.com.png",
-   "title": "New Grad 2027: Analyst, Data Systems and Automation",
-   "location": "Austin, TX",
-   "url": "https://go.vansh.nyc/1CZ",
-   "first_seen": "2026-11-19",
-   "posted": "2026-11-19",
-   "category": "Other"
   },
   {
    "company": "Apple",
@@ -3853,16 +3826,6 @@
    "title": "Software Engineer I",
    "location": "San Francisco, CA",
    "url": "https://www.amazon.jobs/jobs/10608848/apply",
-   "first_seen": "2026-11-19",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Amazon",
-   "logo": "logos/amazon.com.png",
-   "title": "Post-Silicon Systems Validation Engineer I, Annapurna Labs",
-   "location": "Austin, TX",
-   "url": "https://go.vansh.nyc/1D3",
    "first_seen": "2026-11-19",
    "posted": "2026-11-19",
    "category": "SDE"
