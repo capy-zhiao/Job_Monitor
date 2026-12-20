@@ -1070,12 +1070,12 @@
 {
 "date": "2026-12-20",
 "total": 632,
-"ca": 386,
+"ca": 390,
 "by": {
-"SDE": 461,
-"AI/ML": 68,
+"SDE": 456,
+"AI/ML": 72,
 "Research": 43,
-"Security": 32,
+"Security": 33,
 "Other": 28
 }
 }
