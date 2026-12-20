@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20 01:24 UTC",
- "count": 640,
+ "generated_at": "2026-12-20 06:58 UTC",
+ "count": 638,
  "stats": {
   "sources": 180,
   "ats": 27,
@@ -94,15 +94,6 @@
    "url": "https://www.amazon.jobs/jobs/10633697/apply",
    "first_seen": "2026-12-19",
    "posted": "2026-12-20",
-   "category": "SDE"
-  },
-  {
-   "company": "Scotiabank",
-   "logo": "logos/scotiabank.com.png",
-   "title": "Software Engineer",
-   "location": "Toronto, ON, CA, M5H 1H1",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-ON-M5H-1H1/609148717/",
-   "first_seen": "2026-12-19",
    "category": "SDE"
   },
   {
@@ -3706,24 +3697,6 @@
    "category": "SDE"
   },
   {
-   "company": "Micron Technology",
-   "title": "AI Innovation Research Engineer (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/1E1",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "Research"
-  },
-  {
-   "company": "HPE",
-   "title": "Systems / Software Engineer I",
-   "location": "Sunnyvale, CA",
-   "url": "https://go.vansh.nyc/1E0",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
    "company": "General Dynamics Mission Systems Canada",
    "logo": "logos/gdmissionsystems.com.png",
    "title": "Software Engineer – Defence & Sonar Systems  C++/Java",
@@ -4680,6 +4653,15 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
    "first_seen": "2026-09-29",
    "posted": "2026-09-28",
+   "category": "SDE"
+  },
+  {
+   "company": "Scotiabank",
+   "logo": "logos/scotiabank.com.png",
+   "title": "Software Engineer-\tGlobal Payments Engineering",
+   "location": "Toronto, ON, CA, M1L4S2",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-Global-Payments-Engineering-ON-M1L4S2/606433617/",
+   "first_seen": "2026-09-24",
    "category": "SDE"
   },
   {
