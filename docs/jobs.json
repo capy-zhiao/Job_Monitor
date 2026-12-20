@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20 06:58 UTC",
- "count": 638,
+ "generated_at": "2026-12-20 13:08 UTC",
+ "count": 632,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 142
+  "responded": 140
  },
  "jobs": [
   {
@@ -168,26 +168,6 @@
    "location": "San Jose, CA",
    "url": "https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b",
    "first_seen": "2026-12-18",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "first_seen": "2026-12-15",
    "posted": "2026-12-19",
    "category": "SDE"
   },
@@ -441,6 +421,26 @@
    "location": "Remote - San Francisco, CA +2",
    "url": "https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d",
    "first_seen": "2026-12-17",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-15",
    "posted": "2026-12-18",
    "category": "SDE"
   },
@@ -2748,15 +2748,6 @@
    "category": "SDE"
   },
   {
-   "company": "NewsBreak",
-   "title": "Data Infrastructure Engineer New Grad",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "SDE"
-  },
-  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -3629,16 +3620,6 @@
    "category": "SDE"
   },
   {
-   "company": "Trend Micro",
-   "logo": "logos/trendmicro.com.png",
-   "title": "Software Developer",
-   "location": "Ottawa, Canada",
-   "url": "https://go.vansh.nyc/1Gc",
-   "first_seen": "2026-11-21",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "New Grad 2027: Software Engineer, DL Kernel Libraries",
@@ -3679,48 +3660,11 @@
    "category": "Security"
   },
   {
-   "company": "Qualcomm",
-   "title": "DSP Applications Software Engineer - ASICS Engineering",
-   "location": "Austin, TX",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722230518",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "DSP Applications Software Engineer - ASICS Engineering",
-   "location": "Austin, TX",
-   "url": "https://go.vansh.nyc/1Ec",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
    "company": "General Dynamics Mission Systems Canada",
    "logo": "logos/gdmissionsystems.com.png",
    "title": "Software Engineer – Defence & Sonar Systems  C++/Java",
    "location": "Ottawa, ON, Canada",
    "url": "https://jobs.smartrecruiters.com/gdmsi/744000162792867",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
-   "company": "Cadence Design Systems",
-   "title": "Software Engineering, Verification IP Team",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/1Eq",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
-   "company": "Apple",
-   "logo": "logos/apple.com.png",
-   "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
-   "location": "Sunnyvale, CA; Boulder, CO",
-   "url": "https://jobs.apple.com/en-us/details/200696147",
    "first_seen": "2026-11-20",
    "posted": "2026-11-20",
    "category": "SDE"
