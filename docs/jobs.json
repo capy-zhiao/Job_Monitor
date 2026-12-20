@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20 17:50 UTC",
- "count": 632,
+ "generated_at": "2026-12-20 21:17 UTC",
+ "count": 626,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 145
+  "responded": 141
  },
  "jobs": [
   {
@@ -1821,26 +1821,6 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522720",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-09",
-   "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522710",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-09",
-   "category": "SDE"
-  },
-  {
    "company": "Ubisoft",
    "logo": "logos/ubisoft.com.png",
    "title": "Security Site Reliability Specialist",
@@ -2143,16 +2123,6 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526413",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-07",
-   "category": "SDE"
-  },
-  {
    "company": "PayPal",
    "logo": "logos/paypal.com.png",
    "title": "Software Engineer - Android",
@@ -2181,16 +2151,6 @@
    "first_seen": "2026-12-09",
    "posted": "2026-12-07",
    "category": "SDE"
-  },
-  {
-   "company": "BlackBerry",
-   "logo": "logos/blackberry.com.png",
-   "title": "QNX Cybersecurity Analyst",
-   "location": "Ottawa, Ontario",
-   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-07",
-   "category": "Security"
   },
   {
    "company": "Astera Labs",
@@ -2266,16 +2226,6 @@
    "location": "Montréal, Quebec",
    "url": "https://dcbel.bamboohr.com/careers/239",
    "first_seen": "2026-12-05",
-   "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer - Software Asset Management",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer---Software-Asset-Management_R_1517154",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-04",
    "category": "SDE"
   },
   {
@@ -3650,16 +3600,6 @@
    "location": "Ottawa, Canada",
    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
    "first_seen": "2026-11-22",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "New Grad 2027: Software Engineer, DL Kernel Libraries",
-   "location": "Santa Clara, CA",
-   "url": "https://go.vansh.nyc/1F0",
-   "first_seen": "2026-11-21",
    "posted": "2026-11-20",
    "category": "SDE"
   },
