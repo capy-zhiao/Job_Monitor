@@ -1,12 +1,42 @@
 {
- "generated_at": "2026-12-21 06:11 UTC",
- "count": 623,
+ "generated_at": "2026-12-21 15:29 UTC",
+ "count": 620,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 147
+  "responded": 141
  },
  "jobs": [
+  {
+   "company": "Ubisoft",
+   "logo": "logos/ubisoft.com.png",
+   "title": "Development Tester",
+   "location": "Montreal, QC, Canada",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000168247530",
+   "first_seen": "2026-12-21",
+   "posted": "2026-12-21",
+   "category": "Other"
+  },
+  {
+   "company": "General Dynamics Mission Systems Canada",
+   "logo": "logos/gdmissionsystems.com.png",
+   "title": "Human Factors Engineering Analyst",
+   "location": "Calgary, AB, Canada",
+   "url": "https://jobs.smartrecruiters.com/gdmsi/744000168258143",
+   "first_seen": "2026-12-21",
+   "posted": "2026-12-21",
+   "category": "SDE"
+  },
+  {
+   "company": "Cohere",
+   "logo": "logos/cohere.com.png",
+   "title": "Product Security Engineer, North Security",
+   "location": "Toronto",
+   "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2",
+   "first_seen": "2026-10-14",
+   "posted": "2026-12-21",
+   "category": "Security"
+  },
   {
    "company": "Actively AI",
    "title": "New Grad: Applied Research Engineer",
@@ -186,26 +216,6 @@
    "location": "San Jose, CA",
    "url": "https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b",
    "first_seen": "2026-12-18",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "first_seen": "2026-12-15",
    "posted": "2026-12-19",
    "category": "SDE"
   },
@@ -459,6 +469,26 @@
    "location": "Remote - San Francisco, CA +2",
    "url": "https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d",
    "first_seen": "2026-12-17",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-15",
    "posted": "2026-12-18",
    "category": "SDE"
   },
@@ -777,16 +807,6 @@
    "category": "SDE"
   },
   {
-   "company": "Microsoft",
-   "logo": "logos/microsoft.com.png",
-   "title": "Software Engineer Security",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
-   "first_seen": "2026-12-16",
-   "posted": "2026-12-16",
-   "category": "Security"
-  },
-  {
    "company": "GitHub",
    "title": "Software Engineer I - Managed Identity",
    "location": "Remote - USA",
@@ -1051,16 +1071,6 @@
    "category": "SDE"
   },
   {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "Copy of Human Factors Engineering Analyst",
-   "location": "Calgary, AB, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000167290729",
-   "first_seen": "2026-12-16",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
    "company": "DMC Engineering",
    "title": "Entry Level Software Engineer",
    "location": "Seattle, WA; Chicago, IL",
@@ -1239,16 +1249,6 @@
    "location": "New York, NY; Atlanta, GA",
    "url": "https://go.vansh.nyc/20H",
    "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -2181,6 +2181,16 @@
    "category": "SDE"
   },
   {
+   "company": "BlackBerry",
+   "logo": "logos/blackberry.com.png",
+   "title": "QNX Cybersecurity Analyst",
+   "location": "Ottawa, Ontario",
+   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
+   "first_seen": "2026-12-09",
+   "posted": "2026-12-07",
+   "category": "Security"
+  },
+  {
    "company": "Astera Labs",
    "logo": "logos/asteralabs.com.png",
    "title": "New Grad 2027: Platform Software Diagnostics Engineer",
@@ -2805,16 +2815,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ubisoft",
-   "logo": "logos/ubisoft.com.png",
-   "title": "AI Programmer (Far Cry)",
-   "location": "Montreal, QC, Canada",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000164577879",
-   "first_seen": "2026-12-01",
-   "posted": "2026-12-01",
-   "category": "Other"
-  },
-  {
    "company": "Coco Robotics",
    "title": "System Software Engineer",
    "location": "Palo Alto, CA; SF; LA; United States",
@@ -2881,16 +2881,6 @@
    "first_seen": "2026-12-03",
    "posted": "2026-11-30",
    "category": "Other"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-30",
-   "category": "SDE"
   },
   {
    "company": "NVIDIA",
@@ -3631,16 +3621,6 @@
    "category": "SDE"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
    "company": "Apple",
    "logo": "logos/apple.com.png",
    "title": "Software Engineer, Application Developer Experience",
@@ -3997,16 +3977,6 @@
    "url": "https://apply.workable.com/genetec-inc/j/B06F3A67C4/",
    "first_seen": "2026-11-05",
    "posted": "2026-11-05",
-   "category": "SDE"
-  },
-  {
-   "company": "Mozilla",
-   "logo": "logos/mozilla.org.png",
-   "title": "iOS Software Engineer",
-   "location": "Remote Canada",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8302305",
-   "first_seen": "2026-11-04",
-   "posted": "2026-11-04",
    "category": "SDE"
   },
   {
