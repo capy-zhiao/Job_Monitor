@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22 03:36 UTC",
- "count": 615,
+ "generated_at": "2026-12-22 10:53 UTC",
+ "count": 618,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 141
+  "responded": 142
  },
  "jobs": [
   {
@@ -26,6 +26,15 @@
    "first_seen": "2026-12-22",
    "posted": "2026-12-21",
    "category": "AI/ML"
+  },
+  {
+   "company": "Broadcom",
+   "title": "Physical Design Engineer New Grad - ASIC Products Division",
+   "location": "San Jose, CA",
+   "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028391",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-21",
+   "category": "SDE"
   },
   {
    "company": "eBay",
@@ -327,26 +336,6 @@
    "category": "SDE"
   },
   {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "New Grad: Developer Technology Engineer, AI (Master's)",
@@ -579,6 +568,26 @@
    "location": "San Francisco, CA",
    "url": "https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198",
    "first_seen": "2026-12-17",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-15",
    "posted": "2026-12-18",
    "category": "SDE"
   },
@@ -3014,6 +3023,16 @@
    "category": "Security"
   },
   {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-11-29",
+   "category": "SDE"
+  },
+  {
    "company": "Rivet Industries",
    "title": "Software Engineer New Grad - XR Team",
    "location": "Bellevue, WA",
@@ -3585,6 +3604,16 @@
    "url": "https://go.vansh.nyc/1Gu",
    "first_seen": "2026-11-22",
    "posted": "2026-11-22",
+   "category": "SDE"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Android, Level 4 Bitmoji",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
+   "first_seen": "2026-10-06",
+   "posted": "2026-11-21",
    "category": "SDE"
   },
   {
