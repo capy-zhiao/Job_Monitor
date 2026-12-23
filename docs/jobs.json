@@ -1,12 +1,21 @@
 {
- "generated_at": "2026-12-23 10:05 UTC",
- "count": 619,
+ "generated_at": "2026-12-23 17:22 UTC",
+ "count": 623,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 140
+  "responded": 141
  },
  "jobs": [
+  {
+   "company": "Starbucks",
+   "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
+   "location": "Seattle, WA",
+   "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "AI/ML"
+  },
   {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
@@ -16,6 +25,54 @@
    "first_seen": "2026-12-23",
    "posted": "2026-12-23",
    "category": "SDE"
+  },
+  {
+   "company": "General Dynamics Mission Systems Canada",
+   "logo": "logos/gdmissionsystems.com.png",
+   "title": "System Engineering Analyst, Underwater Acoustics",
+   "location": "Cole Harbour, NS, Canada",
+   "url": "https://jobs.smartrecruiters.com/gdmsi/744000168762649",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Consumer Direct Care Network",
+   "title": "IT Data Engineer 1",
+   "location": "Remote in USA",
+   "url": "https://cdcn.avature.net/careers/JobDetail/10148",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer - Meraki Dashboard - Backend (Remote)",
+   "location": "Montreal, Quebec, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Montreal-Quebec-Canada/Software-Developer---Meraki-Dashboard---Backend--Remote-_2035357-1",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)",
+   "location": "Kanata, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer---Meraki-Dashboard---Agentic-Ops--Hybrid-_2035358-1",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Aflac",
+   "title": "IT Data Engineer 1 - AI/LLM",
+   "location": "Remote in USA; United States",
+   "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "AI/ML"
   },
   {
    "company": "State Street",
@@ -40,6 +97,16 @@
    "title": "Jr. Software Engineer",
    "location": "USA",
    "url": "https://app.dover.io/apply/job/7226faa9-d1c6-40c1-962f-dcced66b1f6a/",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Affirm",
+   "logo": "logos/affirm.com.png",
+   "title": "Software Engineer I",
+   "location": "Remote - Canada",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
    "first_seen": "2026-12-22",
    "posted": "2026-12-23",
    "category": "SDE"
@@ -92,15 +159,6 @@
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766345005",
    "first_seen": "2026-12-22",
    "posted": "2026-12-22",
-   "category": "SDE"
-  },
-  {
-   "company": "Scotiabank",
-   "logo": "logos/scotiabank.com.png",
-   "title": "Software Engineer (Java)",
-   "location": "Toronto, ON, CA, M5C2V9",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Java%29-ON-M5C2V9/609195217/",
-   "first_seen": "2026-12-22",
    "category": "SDE"
   },
   {
@@ -250,16 +308,6 @@
    "title": "New Grad 2027: Software Development Engineer, AWS Data Services",
    "location": "Seattle, WA",
    "url": "https://go.vansh.nyc/27F",
-   "first_seen": "2026-12-22",
-   "posted": "2026-12-22",
-   "category": "SDE"
-  },
-  {
-   "company": "Affirm",
-   "logo": "logos/affirm.com.png",
-   "title": "Software Engineer I",
-   "location": "Remote Canada",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
    "first_seen": "2026-12-22",
    "posted": "2026-12-22",
    "category": "SDE"
@@ -3650,16 +3698,6 @@
    "url": "https://apply.workable.com/valsoft-corp/j/B861A5DF14/",
    "first_seen": "2026-10-13",
    "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
-   "company": "Apple",
-   "logo": "logos/apple.com.png",
-   "title": "New Grad 2027: Engineer Evolve Services Rotation Program",
-   "location": "Cupertino, CA; New York, NY; Seattle, WA",
-   "url": "https://go.vansh.nyc/1Kc",
-   "first_seen": "2026-11-26",
-   "posted": "2026-11-23",
    "category": "SDE"
   },
   {
