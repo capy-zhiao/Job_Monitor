@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24 09:29 UTC",
- "count": 627,
+ "generated_at": "2026-12-24 16:47 UTC",
+ "count": 620,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 148
+  "responded": 140
  },
  "jobs": [
   {
@@ -339,15 +339,6 @@
    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/jonassoftwarecanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
    "first_seen": "2026-12-22",
    "posted": "2026-12-22",
-   "category": "SDE"
-  },
-  {
-   "company": "IBM Canada",
-   "logo": "logos/ibm.com.png",
-   "title": "Confluent Entry Level Software Engineer",
-   "location": "Toronto, CA",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147730",
-   "first_seen": "2026-12-22",
    "category": "SDE"
   },
   {
@@ -2933,16 +2924,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
-  },
-  {
    "company": "Microsoft",
    "logo": "logos/microsoft.com.png",
    "title": "Software Engineer",
@@ -3123,16 +3104,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
-  },
-  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -3307,16 +3278,6 @@
    "first_seen": "2026-12-01",
    "posted": "2026-11-30",
    "category": "Security"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-29",
-   "category": "SDE"
   },
   {
    "company": "Rivet Industries",
@@ -3752,16 +3713,6 @@
    "category": "SDE"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
-   "posted": "2026-11-23",
-   "category": "SDE"
-  },
-  {
    "company": "General Dynamics Mission Systems Canada",
    "logo": "logos/gdmissionsystems.com.png",
    "title": "Software Engineer – Defence & Sonar Systems  C++/Java",
@@ -4121,16 +4072,6 @@
    "category": "SDE"
   },
   {
-   "company": "PointClickCare",
-   "logo": "logos/pointclickcare.com.png",
-   "title": "Int Database Reliability Engineer (DBRE)",
-   "location": "Remote or Mississauga",
-   "url": "https://jobs.lever.co/pointclickcare/44f485fb-6d6f-44ed-a034-bb823a5caf1e",
-   "first_seen": "2026-11-02",
-   "posted": "2026-11-02",
-   "category": "SDE"
-  },
-  {
    "company": "Ample Insight",
    "logo": "logos/ampleinsight.com.png",
    "title": "AI Engineer (Agentic Systems)",
@@ -4411,15 +4352,6 @@
    "title": "AI Sales Engineer",
    "location": "Vancouver, British Columbia, Canada",
    "url": "https://versafile1.bamboohr.com/careers/121",
-   "first_seen": "2026-10-13",
-   "category": "SDE"
-  },
-  {
-   "company": "Picton Mahoney Asset Management",
-   "logo": "logos/pictonmahoney.com.png",
-   "title": "Vice President, Data Engineering",
-   "location": "Toronto, Ontario",
-   "url": "https://pictonmahoney.bamboohr.com/careers/373",
    "first_seen": "2026-10-13",
    "category": "SDE"
   },
