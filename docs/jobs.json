@@ -1,12 +1,21 @@
 {
- "generated_at": "2026-12-27 09:19 UTC",
- "count": 617,
+ "generated_at": "2026-12-27 16:32 UTC",
+ "count": 615,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 142
+  "responded": 140
  },
  "jobs": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Early Career - Space",
+   "location": "Sunnyvale, CA",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477505006",
+   "first_seen": "2026-12-27",
+   "posted": "2026-12-27",
+   "category": "SDE"
+  },
   {
    "company": "TetraMem",
    "title": "Software Engineer 1 - Compiler & Runtime",
@@ -1830,16 +1839,6 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Information Security Specialist - PCI DSS Compliance",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist---PCI-DSS-Compliance_R_1517124",
-   "first_seen": "2026-11-03",
-   "posted": "2026-12-15",
-   "category": "Security"
-  },
-  {
    "company": "Zaimler",
    "title": "Software Engineer, Query Engine",
    "location": "San Mateo, CA",
@@ -2612,16 +2611,6 @@
    "first_seen": "2026-12-09",
    "posted": "2026-12-09",
    "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Information Security Specialist (Application Security Advisory Services)",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Application-Security-Advisory-Services-_R_1526472-1",
-   "first_seen": "2026-12-25",
-   "posted": "2026-12-08",
-   "category": "Security"
   },
   {
    "company": "Remarcable",
@@ -3556,16 +3545,6 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/106279857268105926-software-developer-google-workspace-web-and-back-end-developer",
    "first_seen": "2026-11-26",
    "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Information Security Specialist (Bug Bounty Specialist / Production Threat Hunter)",
-   "location": "Toronto, Ontario; Mississauga, Ontario; London, Ontario; Remote Vancouver (WA)",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Bug-Bounty-Specialist---Production-Threat-Hunter-_R_1523281",
-   "first_seen": "2026-11-29",
-   "posted": "2026-11-25",
-   "category": "Security"
   },
   {
    "company": "VersaFile",
