@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28 00:50 UTC",
+ "generated_at": "2026-12-28 07:53 UTC",
  "count": 619,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 149
+  "responded": 146
  },
  "jobs": [
   {
@@ -1451,6 +1451,16 @@
    "category": "SDE"
   },
   {
+   "company": "TD",
+   "logo": "logos/td.com.png",
+   "title": "Information Security Specialist - PCI DSS Compliance",
+   "location": "Toronto, Ontario",
+   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist---PCI-DSS-Compliance_R_1517124",
+   "first_seen": "2026-11-03",
+   "posted": "2026-12-16",
+   "category": "Security"
+  },
+  {
    "company": "Cisco",
    "logo": "logos/cisco.com.png",
    "title": "Software Developer",
@@ -1825,16 +1835,6 @@
    "location": "New York, NY; Atlanta, GA",
    "url": "https://go.vansh.nyc/20H",
    "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -2441,6 +2441,16 @@
    "first_seen": "2026-11-18",
    "posted": "2026-12-10",
    "category": "SDE"
+  },
+  {
+   "company": "TD",
+   "logo": "logos/td.com.png",
+   "title": "Information Security Specialist (Application Security Advisory Services)",
+   "location": "Toronto, Ontario",
+   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Application-Security-Advisory-Services-_R_1526472-1",
+   "first_seen": "2026-12-25",
+   "posted": "2026-12-09",
+   "category": "Security"
   },
   {
    "company": "Ubisoft",
@@ -3307,16 +3317,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
-  },
-  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -3587,6 +3587,16 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/106279857268105926-software-developer-google-workspace-web-and-back-end-developer",
    "first_seen": "2026-11-26",
    "category": "SDE"
+  },
+  {
+   "company": "TD",
+   "logo": "logos/td.com.png",
+   "title": "Information Security Specialist (Bug Bounty Specialist / Production Threat Hunter)",
+   "location": "Toronto, Ontario; Mississauga, Ontario; London, Ontario; Remote Vancouver (WA)",
+   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Bug-Bounty-Specialist---Production-Threat-Hunter-_R_1523281",
+   "first_seen": "2026-11-29",
+   "posted": "2026-11-25",
+   "category": "Security"
   },
   {
    "company": "VersaFile",
@@ -4492,16 +4502,6 @@
    "title": "Industrialization Engineer Intern (Summer 2027)",
    "location": "Longueuil, Canada",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
-   "first_seen": "2026-09-29",
-   "posted": "2026-09-28",
-   "category": "SDE"
-  },
-  {
-   "company": "Lyft",
-   "logo": "logos/lyft.com.png",
-   "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
-   "location": "Toronto, Canada",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
    "first_seen": "2026-09-29",
    "posted": "2026-09-28",
    "category": "SDE"
