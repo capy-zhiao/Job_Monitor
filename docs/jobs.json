@@ -1,12 +1,30 @@
 {
- "generated_at": "2026-12-28 07:53 UTC",
- "count": 619,
+ "generated_at": "2026-12-28 18:46 UTC",
+ "count": 616,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 146
+  "responded": 149
  },
  "jobs": [
+  {
+   "company": "Xylem",
+   "title": "AI and Automation Solutions Analyst - Entry Level",
+   "location": "Clackamas County, OR; Vancouver, BC, Canada",
+   "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250",
+   "first_seen": "2026-12-28",
+   "posted": "2026-12-28",
+   "category": "Other"
+  },
+  {
+   "company": "Meow",
+   "title": "Software Engineer",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true",
+   "first_seen": "2026-12-28",
+   "posted": "2026-12-28",
+   "category": "SDE"
+  },
   {
    "company": "Signed Talent",
    "title": "Founding Software Engineer",
@@ -266,15 +284,6 @@
    "title": "Software Engineer, Infrastructure & Tooling",
    "location": "Remote (Canada)",
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766948005",
-   "first_seen": "2026-12-24",
-   "posted": "2026-12-23",
-   "category": "SDE"
-  },
-  {
-   "company": "Frost",
-   "title": "Software Engineer 1 - Financial Crimes",
-   "location": "Houston, TX; Austin, TX; Dallas, TX; San Antonio, TX; Fort Worth, TX",
-   "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568",
    "first_seen": "2026-12-24",
    "posted": "2026-12-23",
    "category": "SDE"
@@ -620,15 +629,6 @@
    "first_seen": "2026-12-21",
    "posted": "2026-12-21",
    "category": "Other"
-  },
-  {
-   "company": "Meow",
-   "title": "Software Engineer",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true",
-   "first_seen": "2026-12-21",
-   "posted": "2026-12-21",
-   "category": "SDE"
   },
   {
    "company": "General Dynamics Mission Systems Canada",
@@ -1451,16 +1451,6 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Information Security Specialist - PCI DSS Compliance",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist---PCI-DSS-Compliance_R_1517124",
-   "first_seen": "2026-11-03",
-   "posted": "2026-12-16",
-   "category": "Security"
-  },
-  {
    "company": "Cisco",
    "logo": "logos/cisco.com.png",
    "title": "Software Developer",
@@ -1835,6 +1825,16 @@
    "location": "New York, NY; Atlanta, GA",
    "url": "https://go.vansh.nyc/20H",
    "first_seen": "2026-12-15",
+   "posted": "2026-12-15",
+   "category": "SDE"
+  },
+  {
+   "company": "CrowdStrike",
+   "logo": "logos/crowdstrike.com.png",
+   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
+   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
+   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -2329,16 +2329,6 @@
    "category": "SDE"
   },
   {
-   "company": "Ciena",
-   "logo": "logos/ciena.com.png",
-   "title": "Photonic Card Software Developer - New Grad",
-   "location": "Ottawa",
-   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
-   "first_seen": "2026-09-23",
-   "posted": "2026-12-11",
-   "category": "SDE"
-  },
-  {
    "company": "Topstep",
    "title": "Junior Software Development Engineer in Test - SDET",
    "location": "USA",
@@ -2443,14 +2433,14 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Information Security Specialist (Application Security Advisory Services)",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Application-Security-Advisory-Services-_R_1526472-1",
-   "first_seen": "2026-12-25",
-   "posted": "2026-12-09",
-   "category": "Security"
+   "company": "Ciena",
+   "logo": "logos/ciena.com.png",
+   "title": "Photonic Card Software Developer - New Grad",
+   "location": "Ottawa",
+   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
+   "first_seen": "2026-09-23",
+   "posted": "2026-12-10",
+   "category": "SDE"
   },
   {
    "company": "Ubisoft",
@@ -3317,6 +3307,16 @@
    "category": "SDE"
   },
   {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Deep Learning Software Engineering Intern - Summer 2027",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-12-01",
+   "category": "AI/ML"
+  },
+  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -3423,16 +3423,6 @@
    "category": "Other"
   },
   {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-11-30",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "Optical Package Test Engineer New Grad",
@@ -3501,6 +3491,16 @@
    "first_seen": "2026-12-01",
    "posted": "2026-11-30",
    "category": "Security"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-11-29",
+   "category": "SDE"
   },
   {
    "company": "Rivet Industries",
@@ -3580,25 +3580,6 @@
    "category": "SDE"
   },
   {
-   "company": "Google",
-   "logo": "logos/google.com.png",
-   "title": "Software Developer, Google Workspace, Web and Back-End Developer",
-   "location": "Waterloo, ON, Canada",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/106279857268105926-software-developer-google-workspace-web-and-back-end-developer",
-   "first_seen": "2026-11-26",
-   "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Information Security Specialist (Bug Bounty Specialist / Production Threat Hunter)",
-   "location": "Toronto, Ontario; Mississauga, Ontario; London, Ontario; Remote Vancouver (WA)",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Information-Security-Specialist--Bug-Bounty-Specialist---Production-Threat-Hunter-_R_1523281",
-   "first_seen": "2026-11-29",
-   "posted": "2026-11-25",
-   "category": "Security"
-  },
-  {
    "company": "VersaFile",
    "logo": "logos/versafile.com.png",
    "title": "Full Stack SAP Developer ",
@@ -3616,15 +3597,6 @@
    "first_seen": "2026-11-25",
    "posted": "2026-11-25",
    "category": "Security"
-  },
-  {
-   "company": "Google",
-   "logo": "logos/google.com.png",
-   "title": "AI Software Developer, Workspace",
-   "location": "Waterloo, ON, Canada",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/132402672996098758-ai-software-developer-workspace",
-   "first_seen": "2026-11-25",
-   "category": "SDE"
   },
   {
    "company": "Fortinet",
