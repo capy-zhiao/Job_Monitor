@@ -8,13 +8,13 @@
   "last_ok": "2026-12-29"
  },
  "AMD": {
-  "fail_runs": 51,
+  "fail_runs": 52,
   "last_error": "<urlopen error timed out>",
   "last_ok": "2026-12-17",
   "reported_fail": true
  },
  "AMD (Security)": {
-  "fail_runs": 51,
+  "fail_runs": 52,
   "last_error": "<urlopen error timed out>",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -48,7 +48,7 @@
   "last_ok": "2026-12-29"
  },
  "Ampliwork, Inc": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -66,7 +66,7 @@
   "last_ok": "2026-12-29"
  },
  "Arctic Wolf": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
@@ -76,7 +76,7 @@
  },
  "Autodesk": {
   "empty_since": "2026-11-05",
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29",
   "reported_empty": true
@@ -86,7 +86,7 @@
   "last_ok": "2026-12-29"
  },
  "BMO": {
-  "fail_runs": 19,
+  "fail_runs": 20,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-24",
   "reported_fail": true
@@ -97,12 +97,12 @@
   "last_ok": "2026-12-29"
  },
  "BlackBerry": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "BlackBerry (Security)": {
-  "fail_runs": 7,
+  "fail_runs": 8,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27",
   "reported_fail": true
@@ -112,7 +112,7 @@
   "last_ok": "2026-12-29"
  },
  "CIBC": {
-  "fail_runs": 16,
+  "fail_runs": 17,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25",
   "reported_fail": true
@@ -147,7 +147,7 @@
   "last_ok": "2026-12-29"
  },
  "Ciena": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
@@ -162,7 +162,7 @@
   "last_ok": "2026-12-29"
  },
  "Citylogix": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -184,18 +184,18 @@
   "last_ok": "2026-12-29"
  },
  "CrowdStrike": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "Cursor": {
-  "fail_runs": 84,
+  "fail_runs": 85,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
  },
  "D-Wave Quantum": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -245,7 +245,7 @@
   "last_ok": "2026-12-29"
  },
  "Encore Auctions": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -289,7 +289,7 @@
   "last_ok": "2026-12-29"
  },
  "Gaiia": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -362,13 +362,13 @@
  },
  "Intel": {
   "empty_since": "2026-10-20",
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29",
   "reported_empty": true
  },
  "Interac": {
-  "fail_runs": 10,
+  "fail_runs": 11,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-26",
   "reported_fail": true
@@ -382,13 +382,13 @@
   "last_ok": "2026-12-29"
  },
  "Kinaxis": {
-  "fail_runs": 51,
+  "fail_runs": 52,
   "last_error": "<urlopen error [Errno -2] Name or service not known>",
   "last_ok": "2026-12-17",
   "reported_fail": true
  },
  "Kraken Robotics": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -410,7 +410,7 @@
   "last_ok": "2026-12-29"
  },
  "Magical": {
-  "fail_runs": 103,
+  "fail_runs": 104,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-24",
   "reported_fail": true
@@ -420,7 +420,7 @@
   "last_ok": "2026-12-29"
  },
  "Mastercard": {
-  "fail_runs": 0,
+  "fail_runs": 1,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
@@ -437,16 +437,14 @@
   "last_ok": "2026-12-29"
  },
  "Microsoft": {
-  "fail_runs": 4,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-27",
-  "reported_fail": true
+  "last_ok": "2026-12-29"
  },
  "Microsoft (Security)": {
-  "fail_runs": 4,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-27",
-  "reported_fail": true
+  "last_ok": "2026-12-29"
  },
  "Miovision": {
   "fail_runs": 0,
@@ -469,7 +467,7 @@
   "last_ok": "2026-12-29"
  },
  "NVIDIA": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
@@ -478,15 +476,15 @@
   "last_ok": "2026-12-29"
  },
  "Nesto Cloud": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
  },
  "Netflix": {
-  "fail_runs": 1,
+  "fail_runs": 0,
   "last_error": "HTTP Error 429: TOO MANY REQUESTS",
-  "last_ok": "2026-12-28"
+  "last_ok": "2026-12-29"
  },
  "Nokia": {
   "fail_runs": 0,
@@ -562,13 +560,13 @@
   "last_ok": "2026-12-29"
  },
  "Positron": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
  },
  "Power TakeOff": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -578,7 +576,7 @@
   "last_ok": "2026-12-29"
  },
  "PureFacts Financial Solutions": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -604,13 +602,13 @@
   "last_ok": "2026-12-29"
  },
  "SAP": {
-  "fail_runs": 256,
+  "fail_runs": 257,
   "last_error": "HTTP Error 404: Not Found",
   "reported_fail": true
  },
  "SKYTRAC": {
   "empty_since": "2026-11-20",
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_empty": true,
@@ -682,15 +680,16 @@
   "last_ok": "2026-12-29"
  },
  "TD": {
-  "fail_runs": 34,
+  "fail_runs": 35,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-20",
   "reported_fail": true
  },
  "TD (Security)": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-28"
+  "last_ok": "2026-12-28",
+  "reported_fail": true
  },
  "Tailscale": {
   "fail_runs": 0,
@@ -701,7 +700,7 @@
   "last_ok": "2026-12-29"
  },
  "Thomson Reuters": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
@@ -710,7 +709,7 @@
   "last_ok": "2026-12-29"
  },
  "Trend Micro": {
-  "fail_runs": 79,
+  "fail_runs": 80,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-04",
   "reported_fail": true
@@ -758,13 +757,13 @@
   "last_ok": "2026-12-29"
  },
  "Webull": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
  },
  "Whc": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
@@ -804,13 +803,13 @@
   "last_ok": "2026-12-29"
  },
  "nesto": {
-  "fail_runs": 48,
+  "fail_runs": 49,
   "last_error": "HTTP Error 403: Forbidden",
   "last_ok": "2026-12-17",
   "reported_fail": true
  },
  "xAI": {
-  "fail_runs": 84,
+  "fail_runs": 85,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
