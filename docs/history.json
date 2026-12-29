@@ -1,17 +1,5 @@
 [
 {
-"date": "2026-09-30",
-"total": 341,
-"ca": 248,
-"by": {
-"Research": 35,
-"SDE": 229,
-"AI/ML": 44,
-"Security": 12,
-"Other": 21
-}
-},
-{
 "date": "2026-10-01",
 "total": 341,
 "ca": 254,
@@ -1077,6 +1065,18 @@
 "Research": 46,
 "AI/ML": 76,
 "Security": 32
+}
+},
+{
+"date": "2026-12-29",
+"total": 607,
+"ca": 368,
+"by": {
+"SDE": 424,
+"Research": 46,
+"Other": 31,
+"AI/ML": 73,
+"Security": 33
 }
 }
 ]
