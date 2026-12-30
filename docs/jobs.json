@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30 11:10 UTC",
- "count": 610,
+ "generated_at": "2026-12-30 18:31 UTC",
+ "count": 618,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 142
+  "responded": 145
  },
  "jobs": [
   {
@@ -13,6 +13,43 @@
    "title": "New Grad 2027: Software Engineer",
    "location": "San Francisco, CA",
    "url": "https://go.vansh.nyc/2cS",
+   "first_seen": "2026-12-30",
+   "posted": "2026-12-30",
+   "category": "SDE"
+  },
+  {
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "SF",
+   "url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+   "first_seen": "2026-12-30",
+   "posted": "2026-12-30",
+   "category": "SDE"
+  },
+  {
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "NYC",
+   "url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+   "first_seen": "2026-12-30",
+   "posted": "2026-12-30",
+   "category": "SDE"
+  },
+  {
+   "company": "Canadian Bank Note",
+   "logo": "logos/cbnco.com.png",
+   "title": "Quality Engineer",
+   "location": "Ottawa, ON, Canada",
+   "url": "https://jobs.smartrecruiters.com/canadianbanknotecompany/744000169427139",
+   "first_seen": "2026-12-30",
+   "posted": "2026-12-30",
+   "category": "SDE"
+  },
+  {
+   "company": "Achievers",
+   "title": "Junior Software Engineer",
+   "location": "Toronto, ON, Canada",
+   "url": "https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply",
    "first_seen": "2026-12-30",
    "posted": "2026-12-30",
    "category": "SDE"
@@ -3171,6 +3208,16 @@
    "category": "SDE"
   },
   {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "first_seen": "2026-12-04",
+   "posted": "2026-12-02",
+   "category": "AI/ML"
+  },
+  {
    "company": "Microsoft",
    "logo": "logos/microsoft.com.png",
    "title": "Software Engineer",
@@ -3342,6 +3389,16 @@
    "category": "SDE"
   },
   {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Deep Learning Software Engineering Intern - Summer 2027",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-12-01",
+   "category": "AI/ML"
+  },
+  {
    "company": "Marvell",
    "logo": "logos/marvell.com.png",
    "title": "Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start",
@@ -3488,12 +3545,32 @@
    "category": "Security"
   },
   {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-11-29",
+   "category": "SDE"
+  },
+  {
    "company": "Superhuman",
    "logo": "logos/superhuman.com.png",
    "title": "Software Engineer, Backend - GPTZero (Toronto)",
    "location": "Hub - Toronto",
    "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
    "first_seen": "2026-11-29",
+   "posted": "2026-11-29",
+   "category": "SDE"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Android, Level 4 Bitmoji",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
+   "first_seen": "2026-10-06",
    "posted": "2026-11-29",
    "category": "SDE"
   },
