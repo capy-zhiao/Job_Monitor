@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01 01:44 UTC",
- "count": 600,
+ "generated_at": "2027-01-01 08:59 UTC",
+ "count": 594,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 146
+  "responded": 140
  },
  "jobs": [
   {
@@ -2402,15 +2402,6 @@
    "category": "SDE"
   },
   {
-   "company": "BNSF Railway",
-   "title": "Product – Platform & Enterprise Full Stack Software Engineer",
-   "location": "Remote in USA",
-   "url": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors",
-   "first_seen": "2026-12-11",
-   "posted": "2026-12-11",
-   "category": "SDE"
-  },
-  {
    "company": "nCino",
    "title": "Associate Software Engineer - AWS Platform",
    "location": "North Carolina, USA",
@@ -3275,24 +3266,6 @@
    "category": "SDE"
   },
   {
-   "company": "Qualcomm",
-   "title": "Software Engineer - Software Engineering",
-   "location": "Santa Clara, CA",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722449905",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Software Engineer",
-   "location": "Santa Clara, CA",
-   "url": "https://go.vansh.nyc/1OP",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "Deep Learning Software Engineering Intern - Summer 2027",
@@ -3321,42 +3294,12 @@
    "category": "SDE"
   },
   {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
-   "location": "San Jose, CA",
-   "url": "https://jobs.bytedance.com/en/position/7714132455716948277/detail",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "SDE"
-  },
-  {
    "company": "Canadian Bank Note",
    "logo": "logos/cbnco.com.png",
    "title": "Platform Developer",
    "location": "Ottawa, ON, Canada",
    "url": "https://jobs.smartrecruiters.com/canadianbanknotecompany/744000164610761",
    "first_seen": "2026-12-01",
-   "posted": "2026-12-01",
-   "category": "SDE"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
    "posted": "2026-12-01",
    "category": "SDE"
   },
