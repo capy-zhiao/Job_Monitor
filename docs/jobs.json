@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02 03:13 UTC",
+ "generated_at": "2027-01-02 10:28 UTC",
  "count": 584,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 145
+  "responded": 141
  },
  "jobs": [
   {
@@ -3170,16 +3170,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Embedded Software Developer",
@@ -3198,36 +3188,6 @@
    "first_seen": "2026-12-03",
    "posted": "2026-12-02",
    "category": "Security"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Snap",
-   "logo": "logos/snap.com.png",
-   "title": "Software Engineer, Android, Level 4 Bitmoji",
-   "location": "Toronto, Canada",
-   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
-   "first_seen": "2026-10-06",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
   },
   {
    "company": "Canadian Bank Note",
@@ -5045,6 +5005,16 @@
    "category": "SDE"
   },
   {
+   "company": "Waabi",
+   "logo": "logos/waabi.ai.jpg",
+   "title": "Applied Scientist",
+   "location": "Toronto, ON",
+   "url": "https://jobs.lever.co/waabi/df57aa7f-9ce4-46f7-93a5-f8e06c3ae0f3",
+   "first_seen": "2026-09-01",
+   "posted": "2026-05-12",
+   "category": "AI/ML"
+  },
+  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Security Researcher",
@@ -5113,6 +5083,16 @@
    "first_seen": "2026-10-20",
    "posted": "2026-04-23",
    "category": "Other"
+  },
+  {
+   "company": "Waabi",
+   "logo": "logos/waabi.ai.jpg",
+   "title": "Software Engineer, Labelling, Data & Automation",
+   "location": "Toronto, ON",
+   "url": "https://jobs.lever.co/waabi/09e213fd-70fb-4715-949a-891576309002",
+   "first_seen": "2026-09-01",
+   "posted": "2026-04-22",
+   "category": "SDE"
   },
   {
    "company": "Fortinet",
@@ -5213,6 +5193,16 @@
    "first_seen": "2026-10-13",
    "posted": "2026-04-02",
    "category": "SDE"
+  },
+  {
+   "company": "Waabi",
+   "logo": "logos/waabi.ai.jpg",
+   "title": "Research Engineer, World Models",
+   "location": "Toronto, ON",
+   "url": "https://jobs.lever.co/waabi/ef8b9a24-a010-4ef6-814c-3503e268e9a3",
+   "first_seen": "2026-09-01",
+   "posted": "2026-04-02",
+   "category": "Research"
   },
   {
    "company": "Feathery",
@@ -5653,6 +5643,16 @@
    "first_seen": "2026-09-01",
    "posted": "2024-07-23",
    "category": "SDE"
+  },
+  {
+   "company": "Waabi",
+   "logo": "logos/waabi.ai.jpg",
+   "title": "Research Engineer",
+   "location": "Remote US & Canada",
+   "url": "https://jobs.lever.co/waabi/b8498714-0bac-43bc-9483-f2e280547ebe",
+   "first_seen": "2026-09-01",
+   "posted": "2024-06-13",
+   "category": "Research"
   },
   {
    "company": "Robinhood",
